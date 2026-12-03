@@ -86,7 +86,7 @@ h1, h2, h3, h4, .sn, .numeri, table, figcaption { hyphens: none; }
 .toc .t-cap { margin: 0 0 .5mm; }
 .toc .t-cap a { width: 100%; }
 .toc .t-cap b { font: 500 8pt var(--sans); width: 7mm; flex: none; }
-.toc .t-date { font: 400 8pt var(--cond); color: var(--muted); width: 19mm; flex: none; }
+.toc .t-date { font: 400 8pt var(--cond); color: var(--muted); width: 12mm; flex: none; }
 .toc a::after { content: target-counter(attr(href), page); margin-left: auto; padding-left: 4mm; font: 500 8pt var(--sans); }
 .legenda { page: front; break-before: left; padding-top: 2mm; font-size: 10pt; line-height: 13.6pt; }
 .legenda h3 { font: 600 7.4pt var(--sans); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 4mm; }
