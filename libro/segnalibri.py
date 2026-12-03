@@ -5,7 +5,7 @@ import sys, pymupdf as fitz
 interno, finale = "build/interno.pdf", "build/identita-italiana-prova-di-stampa.pdf"
 OFF = len(fitz.open("build/copertina.pdf"))
 PARTI = {"1861–1945": "Parte prima · 1861–1945", "1945–oggi": "Parte seconda · 1945–oggi",
-         "Lo zoom": "Parte terza · Lo zoom", "Dove andiamo": "Parte quarta · Dove andiamo"}
+         "Lo zoom": "Parte terza · Lo zoom", "Le altre Italie": "Parte quarta · Le altre Italie", "Dove andiamo": "Parte quinta · Dove andiamo"}
 APPARATI = ["Note", "Glossario", "Cronologia essenziale", "Bibliografia", "Nota di metodo e verifica dei fatti"]
 FRONTE = {"Indice": "Indice", "Le istantanee e la chiave": "Saggio introduttivo · Le istantanee e la chiave",
           "Centosessant’anni in poche pagine": "Prima di cominciare · Centosessant’anni in poche pagine"}
