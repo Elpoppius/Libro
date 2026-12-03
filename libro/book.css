@@ -1,0 +1,252 @@
+/* ==========================================================
+   Identità italiana — progetto grafico, formato 17 × 24 cm
+   ========================================================== */
+
+/* ---------- Caratteri ---------- */
+@font-face { font-family: "Garamond"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Garamond"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Garamond"; font-weight: 500; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Garamond"; font-weight: 600; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Garamond"; font-weight: 600; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-600-italic.woff2) format("woff2"); }
+@font-face { font-family: "Bodoni"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/bodoni-moda/files/bodoni-moda-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Bodoni"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/bodoni-moda/files/bodoni-moda-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Bodoni"; font-weight: 500; font-style: normal; src: url(node_modules/@fontsource/bodoni-moda/files/bodoni-moda-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Bodoni"; font-weight: 700; font-style: normal; src: url(node_modules/@fontsource/bodoni-moda/files/bodoni-moda-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex"; font-weight: 400; src: url(node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex"; font-weight: 500; src: url(node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex"; font-weight: 600; src: url(node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex Cond"; font-weight: 400; src: url(node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex Cond"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Plex Cond"; font-weight: 500; src: url(node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-500-normal.woff2) format("woff2"); }
+@font-face { font-family: "Plex Cond"; font-weight: 600; src: url(node_modules/@fontsource/ibm-plex-sans-condensed/files/ibm-plex-sans-condensed-latin-600-normal.woff2) format("woff2"); }
+
+:root {
+  --ink: #1B2130;
+  --muted: #62666E;
+  --rule: #CFC9BD;
+  --paper-tint: #F3EFE7;
+  /* fili */
+  --trad: #7B2D5B; --mito: #2E3A87; --cibo: #5E6B1F; --scuola: #1F5F6B; --feste: #C4621A;
+  /* esiti */
+  --no: #A8261E; --mid: #9A6A0E; --ok: #2F6B3A; --tbd: #62666E;
+  --serif: "Garamond", serif;
+  --display: "Bodoni", serif;
+  --sans: "Plex", "DejaVu Sans", sans-serif;
+  --cond: "Plex Cond", "Plex", sans-serif;
+}
+
+/* ---------- Pagina ---------- */
+@page {
+  size: 170mm 240mm;
+  margin: 19mm 32mm 25mm 20mm;
+}
+@page :left {
+  margin-left: 32mm; margin-right: 20mm;
+  @top-left { content: counter(page); font: 500 7.5pt var(--sans); color: var(--ink); vertical-align: bottom; padding-bottom: 5mm; }
+  @top-center { content: "Identità italiana"; font: 400 7pt var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); vertical-align: bottom; padding-bottom: 5mm; }
+}
+@page :right {
+  margin-left: 20mm; margin-right: 32mm;
+  @top-center { content: string(captitle); font: 400 7pt var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--muted); vertical-align: bottom; padding-bottom: 5mm; }
+  @top-right { content: counter(page); font: 500 7.5pt var(--sans); color: var(--ink); vertical-align: bottom; padding-bottom: 5mm; }
+}
+@page :blank { @top-left { content: none; } @top-center { content: none; } @top-right { content: none; } }
+@page front { @top-left { content: none; } @top-center { content: none; } @top-right { content: none; } }
+@page parte { @top-left { content: none; } @top-center { content: none; } @top-right { content: none; } }
+@page capopen { @top-left { content: none; } @top-center { content: none; } @top-right { content: none; }
+  @bottom-right { content: counter(page); font: 500 7.5pt var(--sans); color: var(--ink); } }
+
+html { color: var(--ink); }
+body { margin: 0; font-family: var(--serif); font-size: 11.4pt; line-height: 15.2pt; font-variant-numeric: proportional-nums; }
+h1, h2, h3, h4, .sn, .numeri, table, figcaption { hyphens: none; }
+
+/* ---------- Pagine preliminari ---------- */
+.occhietto, .blank, .frontespizio, .colophon, .indice { page: front; break-after: page; }
+.occhietto { padding-top: 62mm; text-align: center; }
+.occhietto p { text-align: center; font: 400 15pt var(--display); letter-spacing: .02em; margin: 0; }
+.blank { height: 10mm; }
+
+.frontespizio { height: 182mm; display: flex; flex-direction: column; text-align: left; }
+.fr-autore { font: 500 8.5pt var(--sans); letter-spacing: .2em; text-transform: uppercase; margin: 14mm 0 0; }
+.fr-titolo { font: 400 44pt/0.98 var(--display); margin: 10mm 0 0; letter-spacing: -.01em; }
+.fr-titolo em { font-style: italic; }
+.fr-sotto { text-align: left; font: italic 400 14pt/1.3 var(--serif); margin: 8mm 0 0; color: var(--ink); }
+.fr-editore { margin-top: auto !important; font: 500 8pt/1.5 var(--sans); letter-spacing: .12em; text-transform: uppercase; color: var(--muted); margin: 0; }
+
+.colophon { padding-top: 112mm; font-size: 8.4pt; line-height: 11.5pt; color: var(--ink); }
+.colophon p { margin: 0 0 3.2mm; text-align: left; }
+
+.ind-titolo { font: 400 24pt var(--display); margin: 2mm 0 6mm; }
+.toc { list-style: none; margin: 0; padding: 0; font-size: 9.8pt; line-height: 12.6pt; }
+.toc li { display: block; margin: 0; }
+.toc .t-front { margin: 0 0 1.2mm; }
+.toc .t-front a { display: flex; color: inherit; text-decoration: none; }
+.toc .t-parte { font: 600 7.2pt var(--sans); letter-spacing: .16em; text-transform: uppercase; margin: 3.6mm 0 1.2mm; color: var(--ink); }
+.toc .t-cap, .toc .t-cap a { display: flex; align-items: baseline; color: inherit; text-decoration: none; }
+.toc .t-cap { margin: 0 0 .5mm; }
+.toc .t-cap a { width: 100%; }
+.toc .t-cap b { font: 500 8pt var(--sans); width: 7mm; flex: none; }
+.toc .t-date { font: 400 8pt var(--cond); color: var(--muted); width: 19mm; flex: none; }
+.toc a::after { content: target-counter(attr(href), page); margin-left: auto; padding-left: 4mm; font: 500 8pt var(--sans); }
+.legenda { page: front; break-before: left; padding-top: 2mm; font-size: 10pt; line-height: 13.6pt; }
+.legenda h3 { font: 600 7.4pt var(--sans); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 4mm; }
+.legenda p { margin: 0; text-indent: 1.15em; }
+.legenda h3 + p { text-indent: 0; }
+.legenda { font-size: 10.6pt; line-height: 14.4pt; }
+.fili-leg, .esiti-leg { list-style: none; padding: 0; margin: 0 0 5mm; display: grid; grid-template-columns: 1fr 1fr; gap: 1.6mm 6mm; font: 400 8.5pt var(--sans); }
+.fili-leg i { margin-right: 2.5mm; }
+
+/* ---------- Segni dei fili ---------- */
+.g { display: inline-block; width: 2.3mm; height: 2.3mm; vertical-align: .05em; }
+.g-scuola { background: var(--scuola); }
+.g-cibo { background: var(--cibo); border-radius: 50%; }
+.g-trad { background: var(--trad); transform: rotate(45deg) scale(.86); }
+.g-mito { background: var(--mito); clip-path: polygon(50% 0, 100% 100%, 0 100%); width: 2.6mm; }
+.g-feste { border: .55mm solid var(--feste); border-radius: 50%; box-sizing: border-box; }
+
+/* ---------- Parte ---------- */
+.parte { page: parte; break-before: right; break-after: right; height: 188mm; position: relative; }
+.parte-num { font: 500 8.5pt var(--sans); letter-spacing: .22em; text-transform: uppercase; margin: 58mm 0 0; }
+.parte-titolo { font: 400 46pt/1 var(--display); margin: 6mm 0 0; font-variant-numeric: lining-nums; }
+.parte-sotto { font: italic 13pt/1.35 var(--serif); margin: 8mm 0 0; }
+
+/* ---------- Apertura di capitolo ---------- */
+.capitolo { break-before: right; }
+.cap-open { page: capopen; break-after: page; height: 190mm; display: flex; flex-direction: column; }
+.cap-apertura { flex: 1; }
+.cap-num { font: 500 8.5pt var(--sans); letter-spacing: .22em; text-transform: uppercase; margin: 14mm 0 0; }
+.cap-date { font: 400 40pt/1 var(--display); margin: 4mm 0 0; letter-spacing: -.01em; }
+.cap-titolo { font: italic 400 21pt/1.12 var(--display); margin: 5mm 0 0; string-set: captitle content(text); }
+.epigrafe { margin: 12mm 0 0 18mm; font-size: 10pt; line-height: 13.4pt; font-style: italic; }
+.epigrafe p { margin: 0; }
+.epigrafe .ep-fonte { font: 400 7.6pt var(--sans); font-style: normal; margin-top: 2mm; color: var(--muted); }
+.epigrafe .ep-fonte i { font-style: italic; }
+.cap-fili { font: 400 7.6pt var(--sans); color: var(--muted); margin: 9mm 0 0; letter-spacing: .04em; }
+.cap-fili .g { margin-left: 1.6mm; }
+
+.numeri { border-top: .5pt solid var(--ink); padding-top: 3mm; }
+.numeri h3 { font: 600 7pt var(--sans); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 3mm; }
+.numeri dl { margin: 0; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 4mm 5mm; }
+.numeri dt { font: 400 7pt/1.25 var(--cond); color: var(--muted); }
+.numeri dd { margin: 1mm 0 0; font: 500 14pt/1.1 var(--display); font-variant-numeric: lining-nums; }
+.numeri dd small { display: block; font: 400 6.6pt var(--cond); color: var(--muted); margin-top: .6mm; }
+.numeri dd span { display: none; }
+
+/* ---------- Testo corrente ---------- */
+p { margin: 0; text-align: justify; hyphens: manual; orphans: 2; widows: 2; text-indent: 0; position: relative; }
+.capitolo > p + p:not(.interp) { text-indent: 1.15em; }
+.sez { font: 600 7.6pt var(--sans); letter-spacing: .18em; text-transform: uppercase; margin: 9mm 0 4.2mm; padding-top: 2.4mm; border-top: .5pt solid var(--ink); width: 22mm; white-space: nowrap; break-after: avoid; }
+.sottosez { font: italic 400 11.4pt/15.2pt var(--serif); margin: 4mm 0 1mm; break-after: avoid; }
+i, em { font-style: italic; }
+
+/* note a margine: esterne, sul lato del taglio */
+.sn { position: absolute; width: 24mm; text-indent: 0; text-align: left !important; text-align-last: auto; font: 400 7pt/1.3 var(--cond); color: var(--muted); hyphens: none; }
+.pagedjs_right_page .sn { left: calc(100% + 5mm); }
+.pagedjs_left_page .sn { right: calc(100% + 5mm); text-align: right !important; }
+.rk { display: inline-block; font: 600 6.6pt var(--sans); letter-spacing: .04em; color: #fff; background: var(--ink); padding: .25mm 1mm .15mm; border-radius: .6mm; margin-right: 1mm; vertical-align: .05em; text-indent: 0; }
+.int-sn { font: 600 6.6pt var(--sans); letter-spacing: .14em; text-transform: uppercase; color: var(--ink); top: .5mm; }
+
+/* segni dei fili: interni, sul lato della cucitura */
+.fm { position: absolute; top: 1.2mm; display: flex; flex-direction: column; gap: 1mm; }
+.pagedjs_right_page .fm { right: calc(100% + 3.4mm); }
+.pagedjs_left_page .fm { left: calc(100% + 3.4mm); }
+.fm .g { width: 1.9mm; height: 1.9mm; }
+.fm .g-mito { width: 2.2mm; }
+
+.interp { font-style: italic; text-indent: 0; margin-top: 3mm; }
+.interp i { font-style: normal; }
+
+/* ---------- Riquadro ---------- */
+.riquadro { break-before: page; background: #EDF2F1; margin: 0 -4mm 6mm; padding: 6mm 4mm 5mm; box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+.riq-kick { font: 600 7pt var(--sans); letter-spacing: .16em; text-transform: uppercase; color: var(--scuola); text-indent: 0; }
+.riq-titolo { font: 400 17pt/1.15 var(--display); margin: 2mm 0 2.5mm; }
+.riquadro > p { font-size: 10.4pt; line-height: 14pt; text-indent: 0; margin-bottom: 3mm; }
+.riquadro .riq-lead { font-style: italic; margin-bottom: 5mm; }
+figure { margin: 0 0 5mm; break-inside: avoid; }
+figcaption { font: 400 7.8pt/1.3 var(--cond); margin-bottom: 2mm; }
+figcaption b { font-weight: 600; }
+.chart { width: 100%; height: auto; display: block; }
+.chart text { font-family: "Plex Cond"; }
+.chart .ax { font-size: 24px; fill: var(--muted); }
+.chart .val { font-size: 25px; fill: var(--ink); font-weight: 500; }
+.chart .lab { font-size: 25px; fill: var(--ink); }
+.chart .strong { font-weight: 600; }
+.chart .gap { font-size: 40px; fill: var(--muted); }
+.fig-nota { font: italic 400 7pt/1.3 var(--cond) !important; color: var(--muted); text-indent: 0; margin-top: 1.5mm; }
+.metodo { border-top: .5pt solid var(--rule); padding-top: 3mm; margin-top: 2mm; break-inside: avoid; }
+.metodo h4 { font: 600 6.8pt var(--sans); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 2mm; }
+.metodo ul { margin: 0; padding-left: 3.5mm; font: 400 7.6pt/1.35 var(--cond); }
+.metodo li { margin-bottom: 1mm; }
+.riq-fonti { font: 400 7pt/1.35 var(--cond) !important; color: var(--muted); margin-top: 3mm !important; text-align: left; }
+
+/* ---------- Il periodo alla prova ---------- */
+.t-prova { width: 100%; border-collapse: collapse; font: 400 8pt/1.32 var(--cond); margin-top: 1mm; }
+.t-prova th { font: 600 6.6pt var(--sans); letter-spacing: .12em; text-transform: uppercase; text-align: left; padding: 0 2mm 1.6mm 0; border-bottom: .75pt solid var(--ink); }
+.t-prova td { vertical-align: top; padding: 2mm 2mm 2mm 0; border-bottom: .4pt solid var(--rule); }
+.t-prova tr { break-inside: avoid; }
+.t-prova td:nth-child(2) { width: 33%; font-weight: 500; }
+.t-prova td:last-child { width: 19mm; padding-right: 0; }
+.t-prova .rn { width: 7mm; font: 600 6.6pt var(--sans); }
+
+.esito { display: inline-block; font: 600 6.6pt var(--sans); letter-spacing: .04em; padding: .5mm 1.2mm .4mm; border-radius: .6mm; white-space: nowrap; }
+.esito.smentito { color: var(--no); background: #F6E4E1; }
+.esito.parziale { color: var(--mid); background: #F5ECD9; }
+.esito.confermato { color: var(--ok); background: #E2EEE3; }
+.esito.verificare { color: var(--tbd); background: #ECECEA; }
+
+/* ---------- Schede ---------- */
+.scheda { margin: 0 0 5mm; padding-top: 3mm; border-top: .4pt solid var(--rule); break-inside: avoid; }
+.scheda h4 { font: 500 11pt/1.25 var(--serif); margin: 0 0 1.2mm; }
+.scheda h4 .rk { vertical-align: .12em; }
+.scheda p { font-size: 9.6pt; line-height: 12.8pt; text-indent: 0; margin-bottom: 1.4mm; }
+.scheda p b { font-weight: 600; }
+.sc-meta { font: 400 7.4pt/1.3 var(--cond) !important; color: var(--muted); margin-bottom: 2mm !important; }
+.sc-meta .g { margin-right: 1.4mm; }
+.sc-fonti { font: 400 7.2pt/1.35 var(--cond) !important; color: var(--muted); text-align: left !important; }
+.vf { font: 600 6.4pt var(--sans); letter-spacing: .08em; text-transform: uppercase; color: var(--ink); }
+
+/* ---------- Il filo continua, fonti ---------- */
+.filo-continua ul { list-style: none; padding: 0; margin: 0; }
+.filo-continua li { font-size: 10pt; line-height: 13.6pt; margin: 0 0 2mm; padding-left: 5mm; position: relative; text-align: left; }
+.filo-continua li .g { position: absolute; left: 0; top: 1.3mm; }
+.fonti-cap { margin-top: 8mm; border-top: .4pt solid var(--rule); padding-top: 3mm; break-inside: avoid; }
+.fonti-cap h3 { font: 600 6.8pt var(--sans); letter-spacing: .14em; text-transform: uppercase; margin: 0 0 2mm; }
+.fonti-cap p { font: 400 7.4pt/1.4 var(--cond); text-indent: 0; text-align: left; }
+
+.chiusa { margin-top: 15.2pt; text-indent: 0 !important; }
+.capitolo > .sottosez + p, .capitolo > .sez + p { text-indent: 0 !important; }
+
+/* ---------- Note a piè di pagina ---------- */
+
+.fn { float: footnote; font: 400 8.4pt/10.6pt var(--serif); text-align: left; text-indent: 0; hyphens: manual; }
+.fn::footnote-call { content: counter(footnote); font: 400 6.6pt var(--serif); vertical-align: super; line-height: 0; margin-left: .3pt; }
+.fn::footnote-marker { content: counter(footnote) ". "; font-feature-settings: normal; }
+@page { @footnote { border-top: .4pt solid var(--ink); padding-top: 2.2mm; } }
+.attacco { text-indent: 0 !important; }
+.attacco + p { text-indent: 1.15em; }
+
+.cap-titolo-grande { font: 400 30pt/1.06 var(--display); font-style: normal; margin-top: 10mm; letter-spacing: -.01em; }
+.saggio .cap-num, .prima .cap-num { margin-top: 14mm; }
+
+/* ---------- Apparati ---------- */
+.apparati .app-apertura { margin: 0 0 9mm; }
+.apparati .app-apertura .cap-num { margin-top: 6mm; }
+.app-titolo { font: italic 400 26pt/1.1 var(--display); margin: 4mm 0 0; }
+.app-intro { font-style: italic; margin: 0 0 6mm; text-indent: 0 !important; }
+.app-sez { font: 600 7.6pt var(--sans); letter-spacing: .18em; text-transform: uppercase; margin: 8mm 0 3.5mm; padding-top: 2.4mm; border-top: .5pt solid var(--ink); width: 22mm; white-space: nowrap; break-after: avoid; }
+.app-sez + p { text-indent: 0 !important; }
+.apparati > p + p { text-indent: 1.15em; }
+.gloss { margin: 0; }
+.gloss dt { font: 600 10.2pt/13.6pt var(--serif); font-variant: small-caps; letter-spacing: .02em; margin: 3.4mm 0 .4mm; break-after: avoid; }
+.gloss dd { margin: 0; text-align: justify; hyphens: auto; }
+.crono { margin: 0; display: grid; grid-template-columns: 20mm 1fr; row-gap: 1.6mm; }
+.crono dt { font: 500 9pt/15.2pt var(--display); font-variant-numeric: lining-nums; break-after: avoid; }
+.crono dd { margin: 0; font-size: 10.4pt; line-height: 13.8pt; text-align: left; hyphens: auto; padding-top: .7pt; }
+.bib { list-style: none; margin: 0; padding: 0; font-size: 10pt; line-height: 13.4pt; }
+.bib li { padding-left: 5mm; text-indent: -5mm; margin-bottom: 1.5mm; text-align: left; hyphens: auto; break-inside: avoid; }
+.bib .bn { color: var(--muted); font-style: italic; }
+
+/* Indice: WeasyPrint non risolve target-counter dentro flex; uso blocchi e leader */
+.toc .t-cap, .toc .t-cap a, .toc .t-front a { display: block; }
+.toc .t-cap b, .toc .t-date { display: inline-block; vertical-align: baseline; }
+.toc a::after { content: leader(" ") target-counter(attr(href), page); margin-left: 0; padding-left: 0; }

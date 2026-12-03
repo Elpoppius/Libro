@@ -1,0 +1,8 @@
+# dipendenze e file generati
+libro/node_modules/
+__pycache__/
+*.pyc
+# le prove di stampa si rigenerano: nel repository resta solo la copertina
+*.pdf
+!libro/build/copertina.pdf
+.DS_Store

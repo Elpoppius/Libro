@@ -1,0 +1,18 @@
+# Copia di riferimento dei sorgenti
+
+Dal 3 dicembre 2026 la copia unica dei sorgenti è il repository GitHub **Elpoppius/Libro**. Ogni conversazione, su qualunque account:
+- prima di toccare un file fa `git pull` (o clona il repository se non l'ha ancora fatto);
+- applica le modifiche come sostituzioni esatte (`cd libro && python3 ../tools/mrep.py`, JSON [[file, vecchio, nuovo], ...], ogni "vecchio" presente una sola volta), senza sovrascrivere un file intero;
+- ricompila il PDF e controlla che non restino pagine quasi vuote;
+- annota qui sotto, nel registro, che cosa ha applicato, e aggiorna `libro/doc/edizione-a-stampa.md` se cambia una decisione;
+- fa subito commit e `git push`, con un messaggio che dica capitolo e richiesta di Fede. Se il push è rifiutato, `git pull --rebase` e di nuovo push.
+
+Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI-PASSAGGIO.md`, punto 7) e si mandano a Fede in chat.
+
+## Registro
+- 20:57 creata dallo zip originale (thread "Riprendere la revisione del libro").
+- 21:15 ritmo delle frasi, capp. 2-21 (154 sostituzioni) e colophon completato in book.html (thread "Riprendere la revisione del libro"). Le sostituzioni sono in /mnt/project-files/ritmo/.
+- 21:13 colophon: riga sull'aiuto dell'IA (richiesta di Fede).
+- 21:20 fonti deboli: 12 sostituzioni nei capp. 10, 14, 15, 16, 17, 18 (Olivetti, Brixa, stranieri nemici, Isola, Natale, Cavedagna, centro storico di Bologna, San Gennaro, GSPI, Sigonella), approvate da Fede (thread "Rafforzare le fonti deboli"). JSON in /mnt/project-files/fonti/.
+- 21:25 epigrafe cap. 9: Pasolini sostituito con Pertini, 9 luglio 1978 (scelta di Fede; thread "Rafforzare le fonti deboli").
+- 3 dic 08:55 repository GitHub creato da Fede; caricati sorgenti, strumenti (con percorsi relativi al repository) e materiali di lavoro, senza le prove in PDF (conversazione principale, primo account).
