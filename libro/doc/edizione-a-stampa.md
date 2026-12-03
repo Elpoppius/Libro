@@ -2,7 +2,8 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
-## Stato al 3 dicembre 2026 (diciannovesima consegna)
+## Stato al 3 dicembre 2026 (ventesima consegna)
+- **Somme riscritte come analisi (Fede, 3 dicembre)**: le somme ripetevano il capitolo; ora dicono che cosa emerge. Prova sul cap. 4 approvata, poi estesa ai capp. 1-3, 5-16 e 19 (nel 14 e nel 15 i due-tre paragrafi finali sono diventati uno; nel 15 tolto il doppione su bar e pizza). Restano com'erano le somme dei capp. 17 e 18, già analitiche, il cap. 20, che finisce con le strade possibili (tolto un «non X, ma Y»), e le Conclusioni.
 - **Capitolo 3 validato da Fede (3 dicembre)**, con un appunto sui numeri: in lettere fino a cento e le cifre tonde, in cifre gli altri; anniversari e durate restano in lettere; la norma vale anche per i titoletti (Fede, 3 dicembre: «750 grammi di pane», «950 calorie», «110 litri l'anno», «211 euro a testa»). Convertiti in cifre: cap. 3 morti della Grande guerra (530.000-650.000), cap. 5 ARMIR (90.000 su 230.000), cap. 9 tagliatella (12.270ª parte della Torre degli Asinelli), cap. 15 Quartieri Spagnoli (14.000 abitanti), cap. 17 Brand Finance (150.000 persone).
 - **Capitolo 2 validato da Fede (3 dicembre)**, con un appunto valido per tutto il libro: i rimandi in avanti («ci torneremo», «come vedremo», «nel capitolo 12») rompono il racconto e diventano «lo approfondiremo più avanti / dopo / più tardi», senza numero di capitolo; le chiuse di capitolo restano. Sostituiti 14 rimandi (saggio, capp. 1, 2, 10, 11, 15, 17) e tolta in cap. 20 la promessa di una formula che le Conclusioni non usano. Cap. 14 accorciato (frase doppia sul paese raccontato da altri, ultimo paragrafo e chiusa) per togliere una pagina quasi vuota. Prova di stampa: 201 pagine.
 - **Sera del 2 dicembre (decisioni di Fede)**: le frasi «Questo capitolo…» restano (italiano corretto); *Gomorra* non entra; fonti da rafforzare tranne il cap. 1, che è chiuso. **Ritmo** lavorato nei capp. 2-21 (154 sostituzioni, solo periodi spezzati e costruzioni vietate tolte, nessun contenuto nuovo; registro in /mnt/project-files/ritmo/). **Colophon** completato: edizione d'autore fuori commercio, dicembre 2026, caratteri con autori e licenza OFL, senza ISBN né tipografia (da aggiungere per l'autopubblicazione). Bilancio finale nel documento *Identità italiana · Bilancio finale* (Claude Docs).
@@ -46,7 +47,7 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 ## Stile della prosa
 - Modelli: Alberto Angela, Alessandro Barbero, Piero Angela, Alberto Grandi. Prosa divulgativa con il "noi" del narratore.
 - Niente elenchi di tre; niente chiuse a effetto; niente "non X, ma Y"; niente due punti che annunciano la rivelazione.
-- Somme: ragionamento in prosa, senza ripetere i dati.
+- Somme: analisi di che cosa emerge dal capitolo, in prosa, senza riepilogo e senza ripetere i dati (Fede, 3 dicembre).
 - Epigrafi solo su Italia e italiani, verificate.
 - Periferia interna e cintura sempre distinte.
 - Bologna sempre accanto ad altre città.

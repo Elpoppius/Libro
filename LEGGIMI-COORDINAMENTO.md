@@ -21,3 +21,4 @@ Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI
 - 3 dic 12:05 capitolo 3 validato; nuova norma sui numeri (lettere fino a cento e cifre tonde, cifre per gli altri); convertiti 5 numeri lunghi nei capp. 3, 5, 9, 15, 17 (conversazione principale, primo account).
 - 3 dic 12:10 norma sui numeri estesa ai titoletti: «750 grammi di pane» (cap. 3), «950 calorie» (cap. 5), «110 litri l'anno» (cap. 9), «211 euro a testa» (cap. 19) (conversazione principale, primo account).
 - 3 dic 12:25 somme del cap. 4 riscritte come analisi (che cosa emerge) invece che come riepilogo, su indicazione di Fede: prova in attesa del suo sì prima di estenderla agli altri capitoli (conversazione principale, primo account).
+- 3 dic 13:00 somme riscritte come analisi nei capp. 1-16 e 19; 17, 18, 20 e 21 invariati (conversazione principale, primo account).
