@@ -3,7 +3,7 @@
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
 ## Stato al 3 dicembre 2026 (diciannovesima consegna)
-- **Capitolo 3 validato da Fede (3 dicembre)**, con un appunto sui numeri: in lettere fino a cento e le cifre tonde, in cifre gli altri; titoletti e anniversari restano in lettere. Convertiti in cifre: cap. 3 morti della Grande guerra (530.000-650.000), cap. 5 ARMIR (90.000 su 230.000), cap. 9 tagliatella (12.270ª parte della Torre degli Asinelli), cap. 15 Quartieri Spagnoli (14.000 abitanti), cap. 17 Brand Finance (150.000 persone).
+- **Capitolo 3 validato da Fede (3 dicembre)**, con un appunto sui numeri: in lettere fino a cento e le cifre tonde, in cifre gli altri; anniversari e durate restano in lettere; la norma vale anche per i titoletti (Fede, 3 dicembre: «750 grammi di pane», «950 calorie», «110 litri l'anno», «211 euro a testa»). Convertiti in cifre: cap. 3 morti della Grande guerra (530.000-650.000), cap. 5 ARMIR (90.000 su 230.000), cap. 9 tagliatella (12.270ª parte della Torre degli Asinelli), cap. 15 Quartieri Spagnoli (14.000 abitanti), cap. 17 Brand Finance (150.000 persone).
 - **Capitolo 2 validato da Fede (3 dicembre)**, con un appunto valido per tutto il libro: i rimandi in avanti («ci torneremo», «come vedremo», «nel capitolo 12») rompono il racconto e diventano «lo approfondiremo più avanti / dopo / più tardi», senza numero di capitolo; le chiuse di capitolo restano. Sostituiti 14 rimandi (saggio, capp. 1, 2, 10, 11, 15, 17) e tolta in cap. 20 la promessa di una formula che le Conclusioni non usano. Cap. 14 accorciato (frase doppia sul paese raccontato da altri, ultimo paragrafo e chiusa) per togliere una pagina quasi vuota. Prova di stampa: 201 pagine.
 - **Sera del 2 dicembre (decisioni di Fede)**: le frasi «Questo capitolo…» restano (italiano corretto); *Gomorra* non entra; fonti da rafforzare tranne il cap. 1, che è chiuso. **Ritmo** lavorato nei capp. 2-21 (154 sostituzioni, solo periodi spezzati e costruzioni vietate tolte, nessun contenuto nuovo; registro in /mnt/project-files/ritmo/). **Colophon** completato: edizione d'autore fuori commercio, dicembre 2026, caratteri con autori e licenza OFL, senza ISBN né tipografia (da aggiungere per l'autopubblicazione). Bilancio finale nel documento *Identità italiana · Bilancio finale* (Claude Docs).
 - **201 pagine** (copertina compresa), **21 capitoli**.
@@ -57,7 +57,7 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 
 ## Norme redazionali
 - « » per citazioni; “ ” per l'uso distanziato; "per cento" in lettere.
-- Numeri in lettere fino a cento e per le cifre tonde (mille, trecentomila, cinque milioni); in cifre gli altri (530.000); un solo sistema per frase; titoletti e anniversari in lettere (Fede, 3 dicembre).
+- Numeri in lettere fino a cento e per le cifre tonde (mille, trecentomila, cinque milioni); in cifre gli altri (530.000); un solo sistema per frase; stessa norma nei titoletti; anniversari e durate in lettere (Fede, 3 dicembre).
 - Le stime portano il nome di chi le ha fatte.
 - Inchieste in corso: nessuno giudicato. Esiti non definitivi (es. trattative di governo): fuori dal testo.
 - Questioni discusse: posizioni con chi le sostiene, senza verdetto.
