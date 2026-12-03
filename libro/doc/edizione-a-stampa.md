@@ -2,7 +2,8 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
-## Stato al 3 dicembre 2026 (ventunesima consegna)
+## Stato al 3 dicembre 2026 (ventiduesima consegna)
+- **Capitolo 6 (appunti di Fede)**: Sant'Anna di Stazzema «il 12 agosto»; il verdetto sulla Resistenza ha ora un sottotitolo suo, «Una minoranza in armi», perché non c'entrava con «La memoria e la tavola»; somme tolte (le faceva già la sottosezione); chiusa riscritta come sintesi del concetto e della Parte prima: la memoria pubblica è quella dei partigiani, quella della maggioranza è passata per la tavola. Chiusa del cap. 13 riscritta come sintesi della Parte seconda.
 - **Capitolo 5 validato da Fede (3 dicembre).** Sottotitoli generici sostituiti con titoli a tema (richiesta di Fede): i diciassette «Fuori» (capp. 1-14, 16, 17, 19) e, per coerenza, «In Italia» (capp. 17 e 18) e «In America» (cap. 18). Esempi: «Il Grand Tour e i *dago*», «L'uomo solo di Churchill», «Hollywood sul Tevere», «La copertina dello *Spiegel*», «Chiantishire», «Olivetti al MoMA», «Gli zii d'America».
 - **Somme riscritte come analisi (Fede, 3 dicembre)**: le somme ripetevano il capitolo; ora dicono che cosa emerge. Prova sul cap. 4 approvata, poi estesa ai capp. 1-3, 5-16 e 19 (nel 14 e nel 15 i due-tre paragrafi finali sono diventati uno; nel 15 tolto il doppione su bar e pizza). Restano com'erano le somme dei capp. 17 e 18, già analitiche, il cap. 20, che finisce con le strade possibili (tolto un «non X, ma Y»), e le Conclusioni.
 - **Capitolo 3 validato da Fede (3 dicembre)**, con un appunto sui numeri: in lettere fino a cento e le cifre tonde, in cifre gli altri; anniversari e durate restano in lettere; la norma vale anche per i titoletti (Fede, 3 dicembre: «750 grammi di pane», «950 calorie», «110 litri l'anno», «211 euro a testa»). Convertiti in cifre: cap. 3 morti della Grande guerra (530.000-650.000), cap. 5 ARMIR (90.000 su 230.000), cap. 9 tagliatella (12.270ª parte della Torre degli Asinelli), cap. 15 Quartieri Spagnoli (14.000 abitanti), cap. 17 Brand Finance (150.000 persone).
@@ -48,7 +49,7 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 ## Stile della prosa
 - Modelli: Alberto Angela, Alessandro Barbero, Piero Angela, Alberto Grandi. Prosa divulgativa con il "noi" del narratore.
 - Niente elenchi di tre; niente chiuse a effetto; niente "non X, ma Y"; niente due punti che annunciano la rivelazione.
-- Somme: analisi di che cosa emerge dal capitolo, in prosa, senza riepilogo e senza ripetere i dati (Fede, 3 dicembre).
+- Sintesi finale: il concetto che emerge dal capitolo, mai un elenco delle cose affrontate; se l'ultima sottosezione fa già l'analisi, niente somme; chiuse di fine parte come sintesi della parte (Fede, 3 dicembre).
 - Epigrafi solo su Italia e italiani, verificate.
 - Periferia interna e cintura sempre distinte.
 - Bologna sempre accanto ad altre città.
