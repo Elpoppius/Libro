@@ -4,7 +4,7 @@ from weasyprint.text.fonts import FontConfiguration
 FC = FontConfiguration()
 D = pathlib.Path(__file__).resolve().parent
 html = (D / "book.html").read_text()
-ORDER = ["saggio", "prima", "parte1"] + [f"cap{i}" for i in range(1, 7)] + ["parte2"] + [f"cap{i}" for i in range(7, 14)] + ["parte3", "cap14", "cap15", "cap16", "cap17", "cap18", "cap19", "parte4", "cap20", "cap21", "apparati"]
+ORDER = ["saggio", "prima", "parte1"] + [f"cap{i}" for i in range(1, 7)] + ["parte2"] + [f"cap{i}" for i in range(7, 14)] + ["parte3", "cap14", "cap15", "cap16", "cap17", "cap18", "cap19", "cap20", "parte4", "cap21", "cap22", "apparati"]
 corpo = "".join((D / f"{k}.html").read_text() + "\n" for k in ORDER if (D / f"{k}.html").exists())
 html = html.replace("<!--CORPO-->", corpo)
 # nell'indice, i capitoli non ancora scritti restano senza numero di pagina

@@ -1,7 +1,7 @@
 import os as _os
 LIB=_os.environ.get("LIBRO", _os.path.join(_os.path.dirname(_os.path.abspath(__file__)), "..", "libro"))
 import re,sys,collections
-files=["saggio","prima"]+[f"cap{i}" for i in range(1,21)]+["apparati"]
+files=["saggio","prima"]+[f"cap{i}" for i in range(1,23)]+["apparati"]
 P={
  "non X, ma Y": r"\bnon\b[^.;:]{1,80}?,\s+ma\b",
  "non solo… ma": r"\bnon solo\b",
