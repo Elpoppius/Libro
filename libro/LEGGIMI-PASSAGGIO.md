@@ -20,7 +20,8 @@ Struttura (21 capitoli, 200 pagine + copertina):
 - **Fede sta leggendo il libro** e lascia appunti capitolo per capitolo.
   - **Saggio introduttivo: approvato** (2 dicembre). Eseguiti i suoi appunti: spiegato *dago* (storpiatura di Diego); aggiunto il canale Rai *Italiana* (una riga nel saggio a p. 15, un paragrafo nel cap. 17 a p. 137); spiegato anche *wop* (cap. 1 p. 29, cap. 18 p. 142).
   - **Capitolo 1: validato** (2 dicembre). Aggiunte su sua richiesta l'emigrazione dal Nord verso il Sud America (Veneto, Brasile e *talian*, Buenos Aires, la Boca e il Boca Juniors, gnocchi del 29) e l'idea delle **tre Italie** (in Italia, Nord America, Sud America). Corretti i riferimenti rimasti senza nome dopo la rimozione del titoletto «Il racconto alla prova» (capp. 1, 2, 3, 14): attenzione a frasi come «Partiamo dal più grande», dove manca la parola «racconto».
-  - **Capitolo 2**: corretto con le osservazioni di Claude approvate da Fede (2 dicembre sera, sull'altro account); Fede lo sta leggendo (3 dicembre) e manderà i suoi appunti.
+  - **Capitolo 2: validato** (3 dicembre). Unico appunto, valido per tutto il libro: via i rimandi in avanti (vedi regole di stile).
+  - **Prossimo da leggere: capitolo 3.**
   - Sera del 2 dicembre, sull'altro account: ritmo delle frasi nei capp. 2-21, fonti deboli 1-10, colophon, epigrafe Pertini al cap. 9; le frasi «Questo capitolo…» restano; *Gomorra* non entra.
 - Proposta in sospeso: le sei frasi metatestuali «Questo capitolo…» nei capp. 6, 14, 15, 16, 17, 18 andrebbero riscritte partendo da un fatto o da una persona (Fede non ha ancora risposto).
 
@@ -45,6 +46,7 @@ Struttura (21 capitoli, 200 pagine + copertina):
 - Niente triadi (elenchi di tre retorici), niente chiuse a effetto o aforismi.
 - Niente «non X, ma Y» e niente forme camuffate («più che», «prima ancora che», «almeno quanto», «X, non Y»).
 - Niente due punti che annunciano una rivelazione. Niente frasi di servizio («In questo capitolo…»).
+- Niente rimandi in avanti che rompono il racconto («ci torneremo», «come vedremo», «lo vedremo nel capitolo 12»): si scrive «lo approfondiremo più avanti», «dopo», «più tardi», senza numero di capitolo (Fede, 3 dicembre). Le chiuse di capitolo con il raccordo al successivo vanno bene. I rimandi all'indietro («come abbiamo visto nel capitolo 4») restano.
 - Pochi «davvero», «proprio», «insomma» (quest'ultimo a zero).
 - Barbero: persone con un nome, storia lieve ma fedele alle fonti. Grandi: il mito si smonta con un fatto concreto e spiazzante, ironia sui fatti, mai sulle persone. Alberto Angela: contenuto da libro di storia, stile da romanzo. Piero Angela: esposizione piana, numeri resi tangibili (uno su quattro).
 - Il ritmo delle frasi va ancora variato: in ogni sezione una o due frasi brevi di fatto accanto ai periodi lunghi.

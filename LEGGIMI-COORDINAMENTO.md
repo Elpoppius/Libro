@@ -17,3 +17,4 @@ Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI
 - 21:25 epigrafe cap. 9: Pasolini sostituito con Pertini, 9 luglio 1978 (scelta di Fede; thread "Rafforzare le fonti deboli").
 - 3 dic 08:55 repository GitHub creato da Fede; caricati sorgenti, strumenti (con percorsi relativi al repository) e materiali di lavoro, senza le prove in PDF (conversazione principale, primo account).
 - 3 dic 08:56 verifica dal secondo account: testo identico alla copia del 2 dic, build dal repository 203 pagine con Garamond e Bodoni; test di scrittura riuscito.
+- 3 dic 10:30 rimandi in avanti sostituiti con «lo approfondiremo più avanti / dopo / più tardi» in saggio e capp. 1, 2, 10, 11, 15, 17, 20 (15 sostituzioni); cap. 14 accorciato di tre righe (pagina 119 quasi vuota); capitolo 2 validato da Fede (conversazione principale, primo account).
