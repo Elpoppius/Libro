@@ -18,3 +18,4 @@ Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI
 - 3 dic 08:55 repository GitHub creato da Fede; caricati sorgenti, strumenti (con percorsi relativi al repository) e materiali di lavoro, senza le prove in PDF (conversazione principale, primo account).
 - 3 dic 08:56 verifica dal secondo account: testo identico alla copia del 2 dic, build dal repository 203 pagine con Garamond e Bodoni; test di scrittura riuscito.
 - 3 dic 10:30 rimandi in avanti sostituiti con «lo approfondiremo più avanti / dopo / più tardi» in saggio e capp. 1, 2, 10, 11, 15, 17, 20 (15 sostituzioni); cap. 14 accorciato di tre righe (pagina 119 quasi vuota); capitolo 2 validato da Fede (conversazione principale, primo account).
+- 3 dic 12:05 capitolo 3 validato; nuova norma sui numeri (lettere fino a cento e cifre tonde, cifre per gli altri); convertiti 5 numeri lunghi nei capp. 3, 5, 9, 15, 17 (conversazione principale, primo account).

@@ -2,7 +2,8 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
-## Stato al 3 dicembre 2026 (diciottesima consegna)
+## Stato al 3 dicembre 2026 (diciannovesima consegna)
+- **Capitolo 3 validato da Fede (3 dicembre)**, con un appunto sui numeri: in lettere fino a cento e le cifre tonde, in cifre gli altri; titoletti e anniversari restano in lettere. Convertiti in cifre: cap. 3 morti della Grande guerra (530.000-650.000), cap. 5 ARMIR (90.000 su 230.000), cap. 9 tagliatella (12.270ª parte della Torre degli Asinelli), cap. 15 Quartieri Spagnoli (14.000 abitanti), cap. 17 Brand Finance (150.000 persone).
 - **Capitolo 2 validato da Fede (3 dicembre)**, con un appunto valido per tutto il libro: i rimandi in avanti («ci torneremo», «come vedremo», «nel capitolo 12») rompono il racconto e diventano «lo approfondiremo più avanti / dopo / più tardi», senza numero di capitolo; le chiuse di capitolo restano. Sostituiti 14 rimandi (saggio, capp. 1, 2, 10, 11, 15, 17) e tolta in cap. 20 la promessa di una formula che le Conclusioni non usano. Cap. 14 accorciato (frase doppia sul paese raccontato da altri, ultimo paragrafo e chiusa) per togliere una pagina quasi vuota. Prova di stampa: 201 pagine.
 - **Sera del 2 dicembre (decisioni di Fede)**: le frasi «Questo capitolo…» restano (italiano corretto); *Gomorra* non entra; fonti da rafforzare tranne il cap. 1, che è chiuso. **Ritmo** lavorato nei capp. 2-21 (154 sostituzioni, solo periodi spezzati e costruzioni vietate tolte, nessun contenuto nuovo; registro in /mnt/project-files/ritmo/). **Colophon** completato: edizione d'autore fuori commercio, dicembre 2026, caratteri con autori e licenza OFL, senza ISBN né tipografia (da aggiungere per l'autopubblicazione). Bilancio finale nel documento *Identità italiana · Bilancio finale* (Claude Docs).
 - **201 pagine** (copertina compresa), **21 capitoli**.
@@ -56,6 +57,7 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 
 ## Norme redazionali
 - « » per citazioni; “ ” per l'uso distanziato; "per cento" in lettere.
+- Numeri in lettere fino a cento e per le cifre tonde (mille, trecentomila, cinque milioni); in cifre gli altri (530.000); un solo sistema per frase; titoletti e anniversari in lettere (Fede, 3 dicembre).
 - Le stime portano il nome di chi le ha fatte.
 - Inchieste in corso: nessuno giudicato. Esiti non definitivi (es. trattative di governo): fuori dal testo.
 - Questioni discusse: posizioni con chi le sostiene, senza verdetto.
@@ -65,7 +67,7 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 
 ## Aperto (aggiornato il 3 dicembre 2026)
 - **Copia di riferimento**: dal 3 dicembre il repository GitHub Elpoppius/Libro, condiviso dai due account (regole in LEGGIMI-COORDINAMENTO.md); contiene anche il lavoro della sera del 2 dicembre (ritmo capp. 2-21, correzioni cap. 2, fonti deboli 1-10, colophon, epigrafe Pertini al cap. 9). Prova di stampa: 201 pagine.
-- Lettura di Fede: saggio e capp. 1-2 validati; si riprende dal cap. 3.
+- Lettura di Fede: saggio e capp. 1-3 validati; si riprende dal cap. 4.
 - Taglio di circa un quinto dei capp. 14-15: da decidere.
 - Fonti ancora da consultare: Libia 1939 (Annuario statistico 1941); Bolognina, «quasi la metà delle case della periferia» 1906-1939 (Betti e De Maria; togliere *Metronomie* 2007 se il dato è nel volume); GSPI 2026 da ricontrollare prima della stampa.
 - Per l'autopubblicazione: ISBN e tipografia nel colophon; indice dei nomi; 3 mm di abbondanza e copertina stesa.
