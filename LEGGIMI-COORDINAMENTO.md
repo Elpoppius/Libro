@@ -16,3 +16,4 @@ Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI
 - 21:20 fonti deboli: 12 sostituzioni nei capp. 10, 14, 15, 16, 17, 18 (Olivetti, Brixa, stranieri nemici, Isola, Natale, Cavedagna, centro storico di Bologna, San Gennaro, GSPI, Sigonella), approvate da Fede (thread "Rafforzare le fonti deboli"). JSON in /mnt/project-files/fonti/.
 - 21:25 epigrafe cap. 9: Pasolini sostituito con Pertini, 9 luglio 1978 (scelta di Fede; thread "Rafforzare le fonti deboli").
 - 3 dic 08:55 repository GitHub creato da Fede; caricati sorgenti, strumenti (con percorsi relativi al repository) e materiali di lavoro, senza le prove in PDF (conversazione principale, primo account).
+- 3 dic 08:56 verifica dal secondo account: testo identico alla copia del 2 dic, build dal repository 203 pagine con Garamond e Bodoni; test di scrittura riuscito.
