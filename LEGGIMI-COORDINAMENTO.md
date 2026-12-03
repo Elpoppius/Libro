@@ -23,3 +23,4 @@ Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI
 - 3 dic 12:25 somme del cap. 4 riscritte come analisi (che cosa emerge) invece che come riepilogo, su indicazione di Fede: prova in attesa del suo sì prima di estenderla agli altri capitoli (conversazione principale, primo account).
 - 3 dic 13:00 somme riscritte come analisi nei capp. 1-16 e 19; 17, 18, 20 e 21 invariati (conversazione principale, primo account).
 - 3 dic 15:00 capitolo 5 validato; sottotitoli «Fuori», «In Italia», «In America» sostituiti con titoli a tema in 18 capitoli (conversazione principale, primo account).
+- 3 dic 15:20 cap. 6: «nell'agosto» senza anno diventato «il 12 agosto» (Sant'Anna di Stazzema); somme ridotte a un'idea sola; chiusa di fine Parte prima riscritta come bilancio della parte, non come riepilogo (conversazione principale, primo account).
