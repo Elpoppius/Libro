@@ -22,7 +22,8 @@ Struttura (21 capitoli, 200 pagine + copertina):
   - **Capitolo 1: validato** (2 dicembre). Aggiunte su sua richiesta l'emigrazione dal Nord verso il Sud America (Veneto, Brasile e *talian*, Buenos Aires, la Boca e il Boca Juniors, gnocchi del 29) e l'idea delle **tre Italie** (in Italia, Nord America, Sud America). Corretti i riferimenti rimasti senza nome dopo la rimozione del titoletto «Il racconto alla prova» (capp. 1, 2, 3, 14): attenzione a frasi come «Partiamo dal più grande», dove manca la parola «racconto».
   - **Capitolo 2: validato** (3 dicembre). Unico appunto, valido per tutto il libro: via i rimandi in avanti (vedi regole di stile).
   - **Capitolo 3: validato** (3 dicembre). Appunto sui numeri in lettere troppo lunghi, applicato a tutto il libro (vedi regole di stile).
-  - **Prossimo da leggere: capitolo 4.**
+  - **Capitoli 4 e 5: validati** (3 dicembre); il 4 con le somme riscritte come analisi, poi estese a tutto il libro.
+  - **Prossimo da leggere: capitolo 6.**
   - Sera del 2 dicembre, sull'altro account: ritmo delle frasi nei capp. 2-21, fonti deboli 1-10, colophon, epigrafe Pertini al cap. 9; le frasi «Questo capitolo…» restano; *Gomorra* non entra.
 - Proposta in sospeso: le sei frasi metatestuali «Questo capitolo…» nei capp. 6, 14, 15, 16, 17, 18 andrebbero riscritte partendo da un fatto o da una persona (Fede non ha ancora risposto).
 
@@ -38,7 +39,7 @@ Struttura (21 capitoli, 200 pagine + copertina):
 
 **Struttura dei capitoli**
 - Testata: numero, date, titolo, epigrafe. Attacco con una persona con un nome o un documento.
-- Tre sezioni con titoli personalizzati (Contesto · Racconto · Fatti), mai titoli generici.
+- Tre sezioni con titoli personalizzati (Contesto · Racconto · Fatti), mai titoli generici. Anche i sottotitoli: niente «Fuori», «In Italia», «In America» (Fede, 3 dicembre).
 - Al massimo un verdetto «regge» per capitolo.
 - Somme in prosa (senza titoletto), poi la frase di raccordo al capitolo seguente.
 - Note in fondo al libro, raggruppate per capitolo.
