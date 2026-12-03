@@ -6,11 +6,12 @@
 
 Il libro di Federico Brogno *Identità italiana. Come l'Italia si racconta, e che cosa dicono i fatti*, edizione a stampa 17 × 24 cm (copia personale subito, autopubblicazione più avanti). Tesi: gli italiani si raccontano con una storia più lunga e più lineare di quella che hanno avuto, e il racconto toglie di mezzo la trasformazione dalla scarsità all'abbondanza in tre o quattro generazioni. La chiave di lettura viene da Dario Fabbri (cinque strati: Paese fatto dall'alto, povertà rimossa, tragico rifiutato, sguardo degli altri, popolo vecchio), con i suoi limiti dichiarati.
 
-Struttura (21 capitoli, 200 pagine + copertina):
+Struttura (25 capitoli, 222 pagine + copertina, dal 3 dicembre 2026 sera):
 - Saggio introduttivo *Le istantanee e la chiave* · *Prima di cominciare*
 - Parte prima 1861–1945 (capp. 1-6) · Parte seconda 1945–oggi (capp. 7-13): le tredici istantanee
-- Parte terza *Lo zoom*, sei storie: 14 Il paese e la città · 15 La città in vetrina · 16 La fabbrica e la casa · 17 Il potere di piacere · 18 Italiani e italoamericani · 19 Il Natale degli italiani
-- Parte quarta: 20 L'Italia che viene · 21 Conclusioni
+- Parte terza *Lo zoom*, cinque storie: 14 Il paese e la città · 15 La città in vetrina · 16 La fabbrica e la casa · 17 Il potere di piacere · 18 Il Natale degli italiani
+- Parte quarta *Le altre Italie* (le divergenze di chi è partito): 19 Italiani e italoamericani · 20 Italiani del Sud America · 21 Italiani d'Europa e d'Australia · 22 La lingua e i dialetti · 23 La cucina partita
+- Parte quinta *Dove andiamo*: 24 L'Italia che viene · 25 Conclusioni
 - Apparati: note per capitolo, glossario, cronologia essenziale, bibliografia, Nota di metodo e verifica dei fatti
 
 ## 2. A che punto siamo
@@ -86,7 +87,7 @@ libro/
   saggio.html        saggio introduttivo
   prima.html         Prima di cominciare
   parte1..4.html     pagine di parte
-  cap1..cap21.html   capitoli
+  cap1..cap25.html   capitoli
   apparati.html      glossario, cronologia, bibliografia, Nota di metodo
   cover.html         copertina (già pronta in build/copertina.pdf)
   build_wp.py        impagina l'interno con WeasyPrint
