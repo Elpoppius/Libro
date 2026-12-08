@@ -1,0 +1,1 @@
+- 8 dic 2026 (thread ferrovie/fluidità): verifica di fluidità delle Parti prima e seconda (capp. 1-13) su richiesta di Fede, con le osservazioni di un lettore esterno (chiuse a effetto, doppioni, parole-guida «diventa/Paese/racconto»): 81 sostituzioni (lavoro/fluidita*.json), pagine invariate (220 + copertina), Checker a zero tratti.
