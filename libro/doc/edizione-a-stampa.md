@@ -4,7 +4,7 @@
 
 ## Aggiornamento al 9 dicembre 2026
 Decisioni prese dal 4 all'8 dicembre (dettaglio nel registro di LEGGIMI-COORDINAMENTO.md):
-- **4 dicembre**: saggio e capp. 1-17 approvati e validati da Fede dopo gli appunti del 4 dicembre (ultime correzioni: confronto della statura con la Francia tolto dal cap. 2; paesi dormitorio e aree interne raccordati nel cap. 14). Nuova sezione del cap. 14 su urbanistica e consumo di suolo.
+- **4 dicembre**: gli appunti di Fede su saggio e capp. 2-17 applicati, poi «il resto è approvato e validato» (ultime correzioni: confronto della statura con la Francia tolto dal cap. 2; paesi dormitorio e aree interne raccordati nel cap. 14). Nuova sezione del cap. 14 su urbanistica e consumo di suolo.
 - **Struttura dei capitoli** (4 dicembre): i capitoli non chiudono più con una sezione di numeri; il racconto si misura con i numeri dentro la narrazione (descrizione aggiornata nel cap. 25 e nella Nota di metodo).
 - **Parte quarta** (4 dicembre): Sicilia, mafia e separatismo nel cap. 19, con la tesi Pantaleone presentata come contestata; tramezzino e bilinguismo nel cap. 22; *goomba* non inserito (etimologia senza fonte).
 - **Conclusioni** (5 dicembre): riscritte come saggio, non più come rassegna dei cinque fili; dominazioni straniere e mare come crocevia solo nelle Conclusioni, con Fabbri citato da fonte (Deportibus, Ravenna, 2026); il rimando a Fabbri dell'apertura è ammesso qui.
