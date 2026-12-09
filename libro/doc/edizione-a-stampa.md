@@ -2,6 +2,18 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
+## Aggiornamento al 9 dicembre 2026
+Decisioni prese dal 4 all'8 dicembre (dettaglio nel registro di LEGGIMI-COORDINAMENTO.md):
+- **4 dicembre**: saggio e capp. 1-17 approvati e validati da Fede dopo gli appunti del 4 dicembre (ultime correzioni: confronto della statura con la Francia tolto dal cap. 2; paesi dormitorio e aree interne raccordati nel cap. 14). Nuova sezione del cap. 14 su urbanistica e consumo di suolo.
+- **Struttura dei capitoli** (4 dicembre): i capitoli non chiudono più con una sezione di numeri; il racconto si misura con i numeri dentro la narrazione (descrizione aggiornata nel cap. 25 e nella Nota di metodo).
+- **Parte quarta** (4 dicembre): Sicilia, mafia e separatismo nel cap. 19, con la tesi Pantaleone presentata come contestata; tramezzino e bilinguismo nel cap. 22; *goomba* non inserito (etimologia senza fonte).
+- **Conclusioni** (5 dicembre): riscritte come saggio, non più come rassegna dei cinque fili; dominazioni straniere e mare come crocevia solo nelle Conclusioni, con Fabbri citato da fonte (Deportibus, Ravenna, 2026); il rimando a Fabbri dell'apertura è ammesso qui.
+- **Ferrovie e autostrade** (7 dicembre): legge Romita e Autostrada del Sole nel cap. 8, Alta velocità nel cap. 12, scali e caselli nel cap. 16, mobilità futura nel cap. 24 («Come ci si muoverà»).
+- **Chiuse** (8 dicembre): la sezione finale dei capp. 1-13 non riepiloga i fatti ma ne trae un'idea sola; meno chiuse a effetto e doppioni nei capp. 1-13 (verifica di fluidità).
+- **Niente salti in avanti** (8 dicembre): i dati di oggi non stanno nei capitoli storici; povertà, ricchezza, PIAAC, speranza di vita e obesità del 2025 spostati nel cap. 13, il sale iodato nel cap. 10.
+- **Norma tipografica** (8 dicembre): intervalli di anni e di pagine con la lineetta (1958–1963), note comprese.
+- **Consegna a ogni sincronizzazione** (9 dicembre): PDF con le modifiche evidenziate, elenco delle modifiche con le pagine, pagine che slittano. Lo strumento è `tools/evidenzia.py`; il punto di partenza di ogni elenco è l'ultima sincronizzazione registrata in `lavoro/sincronizzazioni/`.
+
 ## Stato al 3 dicembre 2026 (ventiduesima consegna)
 - **Parte quarta «Le altre Italie» (Fede, 3 dicembre sera)**: nuova parte sulla «divergenza evolutiva» tra italiani rimasti e partiti (lingua, cibo, tradizioni). Capp. 19 italoamericani (cibo spostato nel 23), 20 Sud America, 21 Europa e Australia, 22 lingua e dialetti (con l'australitaliano), 23 La cucina partita (Olive Garden, pizza di New York e pepperoni, Boiardi, milanesa, fugazzeta, Spaghettieis, Pellegrini's, parmesan del Wisconsin come caso di studio della divergenza senza la cronaca dell'intervista di Grandi, napolitan di Yokohama). Il Natale diventa il cap. 18 e chiude la Parte terza («cinque storie»); «Dove andiamo» diventa Parte quinta (capp. 24-25). Indice compresso per restare su una pagina. Glossario (Gastarbeiter, lunfardo), cronologia (1888, 1902, 1946, 1955, 1956, 1970) e bibliografia (Baily, Trento, Maiolino) aggiornati.
 - **Revisione della Parte prima (Fede, 3 dicembre, «Sistema»)**: nelle somme niente «per la prima volta», «che ritroveremo», «X riesce dove Y aveva fallito» (l'immagine «le statue e i sussidiari» resta solo nel cap. 4); le chiuse non ripetono la frase d'apertura del capitolo dopo; mobilitati della Grande guerra «quasi sei milioni» (5.903.140) anche nel cap. 3.

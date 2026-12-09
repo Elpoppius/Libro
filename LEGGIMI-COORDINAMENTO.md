@@ -12,6 +12,8 @@ Quando Fede chiede di **sincronizzare tutto su GitHub**, dopo il push si consegn
 - l'elenco delle modifiche fatte dall'ultima sincronizzazione, una per riga: capitolo, numero di pagina stampato in cui si trova ora, breve descrizione;
 - le pagine che slittano senza cambiare testo (da quale pagina e di quanto).
 
+Lo strumento è `tools/evidenzia.py` (uso nell'intestazione del file): confronta il commit dell'ultima sincronizzazione con quello attuale e produce il PDF evidenziato e l'elenco grezzo delle modifiche con le pagine. Ogni sincronizzazione si registra in `lavoro/sincronizzazioni/AAAA-MM-GG.md` (commit di partenza, elenco, slittamenti): la successiva parte dal commit di quel file.
+
 Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI-PASSAGGIO.md`, punto 7) e si mandano a Fede in chat.
 
 ## Registro
@@ -71,3 +73,4 @@ Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI
 - 8 dic 2026 (thread ferrovie/fluidità): verifica di fluidità delle Parti prima e seconda (capp. 1-13) su richiesta di Fede, con le osservazioni di un lettore esterno (chiuse a effetto, doppioni, parole-guida «diventa/Paese/racconto»): 81 sostituzioni (lavoro/revisione-8dic/fluidita-8-dic.json), pagine invariate (220 + copertina), Checker a zero tratti.
 - 8 dic 2026 (stesso thread): tolti i salti in avanti nei capp. 1, 2, 3, 7, 8 (dati di oggi in capitoli storici, richiesta di Fede). Spostati nel cap. 13 la povertà (Vecchi e ISTAT), la ricchezza, il PIAAC, la speranza di vita e l'obesità del 2025; il sale iodato è passato nel cap. 10. Cap. 8 accorciato per non lasciare la chiusa sola in pagina. 218 pp. + copertina: da p. 60 -1, da p. 93 -2.
 - 9 dic 2026: verificato che il lavoro dell'8 dic è tutto su main (8082afb); spostate qui le due righe del registro finite per errore in libro/LEGGIMI-COORDINAMENTO.md; aggiunta la regola sulla consegna a ogni sincronizzazione (richiesta di Fede).
+- 9 dic 2026 09:40 prima sincronizzazione con la nuova regola (Fede: «Sincronizza tutto ed elencami le ultime modifiche non revisionate»). Punto di partenza 0b15edf (4 dic, ultimo stato «approvato e validato»), arrivo ce59232: 286 frasi o note cambiate su 76 pagine, 220 pagine + copertina (prima 216). Elenco e slittamenti in lavoro/sincronizzazioni/2026-12-09.md; nuovo strumento tools/evidenzia.py; libro/doc/edizione-a-stampa.md aggiornato con le decisioni del 4-8 dic e copiato nel progetto claude.ai. Nessun testo del libro modificato.
