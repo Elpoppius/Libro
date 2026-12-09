@@ -12,6 +12,8 @@ Decisioni prese dal 4 all'8 dicembre (dettaglio nel registro di LEGGIMI-COORDINA
 - **Chiuse** (8 dicembre): la sezione finale dei capp. 1-13 non riepiloga i fatti ma ne trae un'idea sola; meno chiuse a effetto e doppioni nei capp. 1-13 (verifica di fluidità).
 - **Niente salti in avanti** (8 dicembre): i dati di oggi non stanno nei capitoli storici; povertà, ricchezza, PIAAC, speranza di vita e obesità del 2025 spostati nel cap. 13, il sale iodato nel cap. 10.
 - **Norma tipografica** (8 dicembre): intervalli di anni e di pagine con la lineetta (1958–1963), note comprese.
+- **Lettura di Fede chiusa** (9 dicembre): validati saggio, capp. 1–24, note e apparati. Le **Conclusioni** (cap. 25) sono sospese: per Fede non sono a fuoco e sono un riassunto, non un saggio su quanto il libro ha scoperto; si riscrivono sul materiale che manderà lui. Prossimo passo: revisione dei capp. 1–13 (Parti terza, quarta e quinta date per buone, salvo le Conclusioni).
+- **Cap. 24** (9 dicembre): ridurre la dipendenza dall'auto chiede prima di ripensare il territorio costruito alla distanza dell'auto; Ferrara come esempio di città contemporanea.
 - **Consegna a ogni sincronizzazione** (9 dicembre): PDF con le modifiche evidenziate, elenco delle modifiche con le pagine, pagine che slittano. Lo strumento è `tools/evidenzia.py`; il punto di partenza di ogni elenco è l'ultima sincronizzazione registrata in `lavoro/sincronizzazioni/`.
 
 ## Stato al 3 dicembre 2026 (ventiduesima consegna)
