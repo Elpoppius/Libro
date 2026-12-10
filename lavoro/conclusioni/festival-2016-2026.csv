@@ -17,7 +17,7 @@ anno,festival,premio,film,regia,paesi,gruppo,tema,sociale,paesi_verificati
 2019,Berlino,Sceneggiatura,La paranza dei bambini,Claudio Giovannesi,Italia,IT,ragazzini nella camorra,si,si
 2020,Berlino,Attore (Elio Germano),Volevo nascondermi,Giorgio Diritti,Italia,IT,Ligabue emarginato e rimpatriato,si,si
 2020,Berlino,Sceneggiatura,Favolacce,Damiano e Fabio D'Innocenzo,Italia/Svizzera,IT,famiglie della periferia romana,si,si
-2023,Berlino,Contributo artistico (fotografia),Disco Boy,Giacomo Abbruzzese,Italia/Francia/Polonia/Belgio,IT-regista,migrante bielorusso nella Legione straniera,si,no
+2023,Berlino,Contributo artistico (fotografia),Disco Boy,Giacomo Abbruzzese,Italia/Francia/Polonia/Belgio,IT-regista,migrante bielorusso nella Legione straniera,si,si
 2017,Cannes,Grand Prix,120 battiti al minuto,Robin Campillo,Francia,FR,attivismo contro l'AIDS,si,si
 2019,Cannes,Grand Prix,Atlantique,Mati Diop,Francia/Senegal/Belgio,FR,operai non pagati e migrazione a Dakar,si,si
 2019,Cannes,Premio della giuria (ex aequo),I miserabili,Ladj Ly,Francia,FR,banlieue e violenza della polizia,si,si
@@ -34,32 +34,32 @@ anno,festival,premio,film,regia,paesi,gruppo,tema,sociale,paesi_verificati
 2024,Venezia,Mastroianni (Paul Kircher),Leurs enfants après eux,Ludovic e Zoran Boukherma,Francia,FR,giovani della Lorena deindustrializzata,si,si
 2025,Venezia,Sceneggiatura,La mattina scrivo,Valérie Donzelli,Francia,FR,uno scrittore che scivola nella povertà,si,si
 2019,Berlino,Gran premio della giuria,Grazie a Dio,François Ozon,Francia,FR,abusi nel clero di Lione,si,si
-2023,Berlino,Orso d'oro,Sull'Adamant,Nicolas Philibert,Francia,FR,un centro diurno psichiatrico,si,no
-2024,Berlino,Orso d'oro,Dahomey,Mati Diop,Francia/Senegal/Benin,FR,restituzione dei beni coloniali,si,no
+2023,Berlino,Orso d'oro,Sull'Adamant,Nicolas Philibert,Francia,FR,un centro diurno psichiatrico,si,si
+2024,Berlino,Orso d'oro,Dahomey,Mati Diop,Francia/Senegal/Benin,FR,restituzione dei beni coloniali,si,si
 2019,Cannes,Palma d'oro,Parasite,Bong Joon-ho,Corea del Sud,KR,disuguaglianza di classe,si,si
 2022,Cannes,Regia,Decision to Leave,Park Chan-wook,Corea del Sud,KR,noir sentimentale,no,si
 2022,Cannes,Attore (Song Kang-ho),Broker,Hirokazu Kore'eda,Corea del Sud,KR,neonati abbandonati e baby box,si,si
-2017,Berlino,Attrice (Kim Min-hee),On the Beach at Night Alone,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,no
-2020,Berlino,Regia,The Woman Who Ran,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,no
-2021,Berlino,Sceneggiatura,Introduction,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,no
-2022,Berlino,Gran premio della giuria,The Novelist's Film,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,no
-2024,Berlino,Gran premio della giuria,A Traveler's Needs,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,no
+2017,Berlino,Attrice (Kim Min-hee),On the Beach at Night Alone,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,si
+2020,Berlino,Regia,The Woman Who Ran,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,si
+2021,Berlino,Sceneggiatura,Introduction,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,si
+2022,Berlino,Gran premio della giuria,The Novelist's Film,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,si
+2024,Berlino,Gran premio della giuria,A Traveler's Needs,Hong Sang-soo,Corea del Sud,KR,relazioni intime,no,si
 2026,Venezia,Gran premio della giuria,Possible Love,Lee Chang-dong,Corea del Sud/Stati Uniti,KR,non verificato,?,si
 2016,Cannes,Regia (ex aequo),Personal Shopper,Olivier Assayas,Francia,FR,lutto e fantasmi,no,si
 2016,Venezia,Mastroianni (Paula Beer),Frantz,François Ozon,Francia/Germania,FR,lutto dopo la Grande guerra,no,si
 2016,Berlino,Regia,Le cose che verranno,Mia Hansen-Løve,Francia/Germania,FR,una professoressa che invecchia,no,si
 2018,Venezia,Regia,I fratelli Sisters,Jacques Audiard,Stati Uniti/Francia/Romania/Spagna,FR-coprod,western,no,si
-2018,Berlino,Attore (Anthony Bajon),La Prière,Cédric Kahn,Francia,FR,comunità di recupero dalla droga,si,no
+2018,Berlino,Attore (Anthony Bajon),La Prière,Cédric Kahn,Francia,FR,comunità di recupero dalla droga,si,si
 2019,Venezia,Gran premio della giuria,L'ufficiale e la spia,Roman Polanski,Francia/Italia,FR,affare Dreyfus e antisemitismo,in parte,si
 2019,Berlino,Orso d'oro,Synonymes,Nadav Lapid,Francia/Israele/Germania,FR-coprod,un israeliano che rinnega il suo paese a Parigi,in parte,si
 2020,Berlino,Orso d'argento 70ª Berlinale,Imprevisti digitali,Delépine e Kervern,Francia/Belgio,FR,precarietà e debiti nell'era digitale,si,si
 2021,Cannes,Regia,Annette,Leos Carax,Francia (coprod.),FR,musical,no,si
 2022,Cannes,Grand Prix (ex aequo),Stars at Noon,Claire Denis,Francia,FR,thriller sentimentale,no,si
-2022,Berlino,Regia,Incroci sentimentali,Claire Denis,Francia,FR,triangolo amoroso,no,no
+2022,Berlino,Regia,Incroci sentimentali,Claire Denis,Francia,FR,triangolo amoroso,no,si
 2023,Cannes,Regia,Il gusto delle cose,Trần Anh Hùng,Francia,FR,cucina e amore,no,si
-2023,Berlino,Regia,Le Grand Chariot,Philippe Garrel,Francia,FR,famiglia di marionettisti,no,no
-2024,Berlino,Premio della giuria,L'impero,Bruno Dumont,Francia (coprod.),FR,fantascienza parodica,no,no
-2025,Berlino,Contributo artistico,La Tour de glace,Lucile Hadžihalilović,Francia (paesi da verificare),FR,fiaba,no,no
+2023,Berlino,Regia,Le Grand Chariot,Philippe Garrel,Francia/Svizzera,FR,famiglia di marionettisti,no,si
+2024,Berlino,Premio della giuria,L'impero,Bruno Dumont,Francia/Belgio/Italia/Portogallo/Germania,FR,fantascienza parodica,no,si
+2025,Berlino,Contributo artistico,La Tour de glace,Lucile Hadžihalilović,Francia/Italia/Germania,FR,fiaba,no,si
 2026,Cannes,Sceneggiatura,Notre Salut,Emmanuel Marre,Francia/Belgio,FR,non verificato,?,si
 2026,Venezia,Sceneggiatura,Un bon petit soldat,Stéphane Brizé,Francia,FR,non verificato,?,si
 2026,Venezia,Mastroianni (Malou Khebizi),15/18,Cédric Kahn,Francia,FR,non verificato,?,si

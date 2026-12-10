@@ -1,6 +1,6 @@
 # Conclusioni (cap. 25): scaletta a imbuto
 
-Proposta del 10 dicembre 2026, da approvare con Fede. Nasce dal dialogo in appunti-dialogo.md; ogni dato citato qui è verificato lì, con le fonti.
+Approvata da Fede il 10 dicembre 2026 (15:08), con la correzione sulla punta. Nasce dal dialogo in appunti-dialogo.md; ogni dato citato qui è verificato lì, con le fonti.
 
 ## Principio: l'effetto imbuto
 
@@ -18,7 +18,7 @@ Regole di stile da rispettare:
 - rimandi solo come «lo approfondiremo più avanti», e qui non servono;
 - numeri in lettere fino a cento e per le cifre tonde;
 - interpretazioni costruite nel testo e appoggiate ai fatti;
-- niente politica: solo la nota sulla stratificazione, anche nell'argomento dei più conservatori.
+- politica (precisazione di Fede, 10 dic, 15:08): non si toglie per principio; si tolgono solo gli schieramenti espliciti. I fatti politici e le misure di governo possono entrare come fatti, senza prendere parte.
 
 ## 0. La bocca dell'imbuto: il paradosso del libro
 
@@ -108,6 +108,7 @@ Regole di stile da rispettare:
 ## 5. La paura (scala: la psicologia di un popolo; soggetto: «noi»)
 
 **Cosa entra:**
+- **Lo straniero ricco e quello povero (come dato fiscale, senza schieramenti).** Regime dei neo-residenti: imposta fissa di 100.000 euro l'anno sui redditi esteri dal 2017, 200.000 dal 2024, 300.000 dal 2026, alzata da governi di colore diverso. Lo straniero ricco viene attirato con un'imposta fissa, quello povero viene temuto.
 - **Aporofobia.** Cortina: si rifiuta il povero più dello straniero. Gli italiani stimavano gli immigrati a circa un quarto della popolazione, contro il 7% reale (Eurobarometro 2018).
 - **La nota senza politica.** Anche nell'argomento dei più conservatori, le «radici» sono una stratificazione di popoli.
 - **Il popolo vecchio.**
@@ -125,18 +126,21 @@ Nota di stile: qui il leitmotiv va detto una volta sola, senza elenco: paura, fu
 
 ## 6. La punta dell'imbuto: la provocazione (soggetto: il lettore)
 
-La domanda di Fede, quasi letterale:
+Correzione di Fede (10 dic, 15:08): la punta non riprende ciò che si è appena visto. Si apre subito con un attacco come «Alla luce di ciò» o «Preso in considerazione tutto questo» e si va dritti alla domanda, quasi letterale:
 
 «E se raccontassimo l'Italia come popolo di migranti, diversi tra loro e con ferite di povertà, saremmo forse più consapevoli. Ma questo ci renderebbe ancora il Belpaese?»
 
-Nessuna risposta, nessuna proposta. Prima della domanda bastano due o tre righe che rimettono in fila le immagini dell'imbuto: il nome nato in Calabria, la solfara di Favara, il ragioniere Fantozzi, il barcone. Poi la domanda, e il libro finisce.
+Niente risposta, niente proposta, niente riepilogo. Il libro finisce sulla domanda.
 
-## Da verificare prima della stesura
+## Verifiche del 10 dicembre (tutte chiuse)
 
-- Hobsbawm: il 2,5% di italofoni (cifra di De Mauro, da ricontrollare sulla pagina).
-- Costituzione, art. 6.
-- Status dell'Italia romana come non provincia, e Diocleziano.
-- Mazzini e la Terza Roma.
-- I patrioti del Sud.
-- Flat tax per i nuovi residenti: probabilmente esce, perché porterebbe la politica dentro.
-- Le tredici righe di Berlino nel CSV, che però non toccano la tesi.
+- **Lingua all'Unità.** Il 2,5% è la stima di Tullio De Mauro; altre stime arrivano al 9,5% (Castellani) e al 12% (Serianni). Nel testo va scritto «secondo la stima più bassa, quella di De Mauro», con la forbice.
+- **Costituzione, art. 6.** «La Repubblica tutela con apposite norme le minoranze linguistiche»; attuato con la legge 482/1999, cinquantun anni dopo.
+- **Italia romana.** Fino alla riforma di Diocleziano l'Italia, Sicilia esclusa, non era divisa in province ma in città e municipi; poi viene provincializzata e divisa fra Italia annonaria e suburbicaria.
+- **Terza Roma.** Concetto mazziniano: dopo la Roma dei Cesari e quella dei papi, la Roma del popolo con il compito di «rimutare» l'Europa.
+- **Patrioti del Sud.** Il contributo meridionale all'Unità fu reale (reti patriottiche 1857–1860, insurrezione lucana del 1860), poi marginalizzato. Fino al 1848 nel Regno di Napoli convive una «doppia patria», borbonica e italiana. Il 1848 siciliano fu anche separatismo da Napoli.
+- **Flat tax neo-residenti.** 100.000 euro dal 2017, 200.000 dal 2024 (d.l. 113/2024), 300.000 dal 2026 (legge di bilancio 2026). Rientra nel blocco 5 come dato fiscale.
+- **Legnano e Alberto da Giussano.** Con la precisazione di Fede il riuso del simbolo da parte di un partito può restare come fatto, senza giudizio.
+- **CSV dei festival.** Tutte le 64 righe hanno ora i paesi verificati. *La Tour de glace* (Berlino 2025) è una coproduzione con l'Italia, *L'impero* anche.
+
+Fonti nel file appunti-dialogo.md, sezione «Verifiche per la scaletta».
