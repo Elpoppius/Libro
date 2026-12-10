@@ -235,6 +235,7 @@ figcaption b { font-weight: 600; }
 .app-intro { font-style: italic; margin: 0 0 6mm; text-indent: 0 !important; }
 .app-sez { font: 600 7.6pt var(--sans); letter-spacing: .18em; text-transform: uppercase; margin: 8mm 0 3.5mm; padding-top: 2.4mm; border-top: .5pt solid var(--ink); width: 22mm; white-space: nowrap; break-after: avoid; }
 .app-sez + p { text-indent: 0 !important; }
+#bibliografia .app-sez { margin-top: 6mm; }
 .apparati > p + p { text-indent: 1.15em; }
 .gloss { margin: 0; }
 .gloss dt { font: 600 10.2pt/13.6pt var(--serif); font-variant: small-caps; letter-spacing: .02em; margin: 3.4mm 0 .4mm; break-after: avoid; }
