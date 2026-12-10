@@ -2,6 +2,9 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
+## Aggiornamento al 10 dicembre 2026
+- **Conclusioni (cap. 25) riscritte e approvate da Fede** dopo il dialogo del 10 dicembre (appunti, scaletta a imbuto e stesure in `lavoro/conclusioni/`). Il capitolo sviluppa un ragionamento invece di riassumere il libro: il punto zero come desiderio diventato origine; la migrazione lasciata fuori dal racconto e il passato senza fame; lo Stato custode (primato UNESCO al posto della leggenda del «50 per cento», riforma dei musei del 2014, la *Ragazza con l'orecchino di perla* a Bologna); il cinema come specchio (neorealismo, Fantozzi e i due tempi di Pirandello, festival 2016–2026 a confronto con la Francia, *Benvenuti al Sud* come caso isolato, *Cento domeniche*); la chiave di Fabbri come metodo e provocazione; aporofobia ed età; la domanda finale, con la parola «Belpaese» solo nell'ultima riga. Tolta la proposta della giornata delle migrazioni. Otto pagine (175–182), 24 note; libro a 224 pagine più la copertina.
+
 ## Aggiornamento al 9 dicembre 2026
 Decisioni prese dal 4 all'8 dicembre (dettaglio nel registro di LEGGIMI-COORDINAMENTO.md):
 - **4 dicembre**: gli appunti di Fede su saggio e capp. 2-17 applicati, poi «il resto è approvato e validato» (ultime correzioni: confronto della statura con la Francia tolto dal cap. 2; paesi dormitorio e aree interne raccordati nel cap. 14). Nuova sezione del cap. 14 su urbanistica e consumo di suolo.
