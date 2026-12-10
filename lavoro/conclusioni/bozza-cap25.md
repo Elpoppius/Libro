@@ -1,6 +1,6 @@
 # Conclusioni — terza stesura, rivista (10 dicembre 2026)
 
-Bozza da rivedere con Fede. Correzione di Fede alla seconda stesura (16:26): niente riassunti di dati e temi già trattati, si sviluppa il pensiero emerso nel dialogo. Ogni sezione è un passaggio del ragionamento; i fatti entrano solo dove reggono un argomento, quasi senza cifre. Le note con [^n] vanno convertite nel sistema del libro dopo l'approvazione. Revisione delle 17:01: aggiunti i remake italiani di commedie francesi (Benvenuti al Sud e gli altri). Revisione delle 16:54: mostra di Bologna e cambiamento dal 2014 in chiusura di «Custodi», primato UNESCO al posto della percentuale (che è una leggenda), parametro della Francia nel cinema, domanda finale preparata dalla storia del nome Belpaese. Il file libro/cap25.html non è stato toccato.
+Bozza da rivedere con Fede. Correzione di Fede alla seconda stesura (16:26): niente riassunti di dati e temi già trattati, si sviluppa il pensiero emerso nel dialogo. Ogni sezione è un passaggio del ragionamento; i fatti entrano solo dove reggono un argomento, quasi senza cifre. Le note con [^n] vanno convertite nel sistema del libro dopo l'approvazione. Revisione delle 17:01: aggiunti i remake italiani di commedie francesi (Benvenuti al Sud e gli altri). Revisione delle 16:54: mostra di Bologna e cambiamento dal 2014 in chiusura di «Custodi», primato UNESCO al posto della percentuale (che è una leggenda), parametro della Francia nel cinema, domanda finale preparata per gradi (correzione delle 17:03: si arriva alla domanda dall'Italia descritta nel capitolo, non dalla storia della parola Belpaese). Il file libro/cap25.html non è stato toccato.
 
 ---
 
@@ -77,9 +77,11 @@ A questa paura se ne somma un'altra, che riguarda l'età. Gli studi sull'atteggi
 
 ## Una domanda
 
-Il nome con cui l'Italia ama chiamarsi ha una storia che somiglia a quelle raccontate in questo libro. Il primo a usarlo è Dante, nel canto del conte Ugolino, dentro un'invettiva contro Pisa: l'Italia è il «bel paese là dove 'l sì suona», una terra riconosciuta dal modo di dire sì, in un'epoca in cui ogni città aveva il suo volgare. Petrarca lo riprende e ne disegna i confini, con l'Appennino che la divide e con il mare e le Alpi che la circondano. Nel 1876 l'abate Antonio Stoppani ne fa il titolo di un libro di divulgazione sulle bellezze naturali e sulla geologia della penisola, che diventa uno dei grandi successi editoriali dell'Italia unita. Trent'anni dopo un industriale lombardo, Egidio Galbani, chiama Bel Paese un formaggio, e sull'etichetta mette il ritratto di Stoppani e la carta d'Italia.[^29]
+Ne esce il ritratto di un popolo di migranti spaventati. Si è mosso più di quasi ogni altro in Europa, e oggi teme chi si muove. Ha conosciuto la fame fino a due o tre generazioni fa, e sopra quella fame ha costruito un racconto in cui la fame non compare.
 
-In sei secoli il Belpaese è stato una lingua, un paesaggio, una geologia e un prodotto da banco. Quasi mai è stato un popolo. È una terra bella da guardare e ferma, in cui le persone compaiono poco, e forse per questo è il nome perfetto per un racconto rivolto all'indietro. Un paesaggio non emigra e non ha paura di tornare povero. Le persone sì.
+Il nome che preferisce darsi, Belpaese, è il nome di quel racconto. Descrive una terra più che un popolo: colline, città d'arte, borghi, tavole apparecchiate. È un'immagine che rassicura, perché la bellezza di un paesaggio non invecchia e non emigra. A un popolo che ha paura offre proprio ciò di cui ha bisogno, un posto fermo in cui riconoscersi senza imbarazzo. Ed è anche l'immagine che il mondo viene a cercare, e che l'Italia ha imparato a vendere.
+
+Dentro quella cornice, però, le persone stanno strette. Non c'è posto per chi è partito con la valigia, né per il povero che arriva oggi e ricorda quello che eravamo. Cambiare racconto vorrebbe dire rinunciare a una parte di quella consolazione, e mettere nel quadro le partenze e la povertà da cui si partiva. Ne verrebbe fuori forse un Paese più vero e meno bello da guardare. O forse bello in un altro modo, che ancora non sappiamo raccontare.
 
 Alla luce di tutto questo, la domanda resta aperta. E se raccontassimo l'Italia come un popolo di migranti, diversi tra loro e con ferite di povertà? Saremmo forse più consapevoli. Ma questo ci renderebbe ancora il Belpaese?
 
@@ -115,4 +117,3 @@ Alla luce di tutto questo, la domanda resta aperta. E se raccontassimo l'Italia 
 [^26]: Legge 11 dicembre 2016, n. 232; d.l. 9 agosto 2024, n. 113; legge di bilancio 2026; Commissione europea, Eurobarometro speciale 469, 2018.
 [^27]: T. Dohmen, A. Falk, B. Golsteyn, D. Huffman, U. Sunde, «Risk Attitudes Across the Life Course», *The Economic Journal*, 127 (2017).
 [^28]: D. Fabbri a Deportibus, Ravenna, in A. Puccini, *Messaggero Marittimo*, 21 maggio 2026.
-[^29]: Dante, *Inferno*, XXXIII, 80; Petrarca, *Canzoniere*, CXLVI; A. Stoppani, *Il Bel Paese*, Milano 1876; Avvenire, 4 aprile 2024; Fondazione Micheletti, «Il bicentenario della nascita di Antonio Stoppani».
