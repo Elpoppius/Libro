@@ -167,3 +167,6 @@ Fonte di base: voce «Neorealismo (cinema)» di Wikipedia in italiano e voci dei
   - Questo è lo «sguardo degli altri» di cui parla Fede: un'Italia ricostruita sulle sue rovine, raccontate senza vergogna.
 
 **Decisione di Fede (10 dic, 14:18).** La Corea esce dal confronto: ai festival è in pratica un autore solo (Hong Sang-soo) più *Parasite*. Il confronto resta Italia–Francia: il cinema francese entra dentro le città, quello italiano meno. Domanda aperta di Fede: il cinema italiano riesce oggi a raccontare la condizione in cui siamo? Prossimo passo: l'andamento dagli anni Ottanta in poi (prima in dialogo, verifiche dopo).
+
+**Andamento dagli anni Ottanta (dialogo, 10 dic; da verificare film per film).** Il cinema italiano racconta la condizione presente attraverso tre filtri: il crimine (Gomorra, Suburra), la commedia (Virzì, Zalone), il passato (C'è ancora domani, Padrenostro, Vermiglio). Due Italie premiate: l'Oscar premia quella nostalgica e bonaria (Nuovo Cinema Paradiso, Mediterraneo, La vita è bella, La grande bellezza), i festival quella del Sud, del crimine e dei migranti.
+**Tesi di Fede (14:21).** Negli ultimi dieci anni si è ripresa una tradizione più viva di racconto. Ma l'italiano non viene raccontato per quello che è: il cinema racconta gli altri, coloro di cui ha paura.
