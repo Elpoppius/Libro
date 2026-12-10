@@ -64,3 +64,21 @@ PIAAC 2023 (OCSE): in Italia il 35% degli adulti è al livello 1 o sotto nella l
 Fonti: https://www.oecd.org/it/publications/indagine-sulle-competenze-degli-adulti-2023_e014fcfb-it/italia_859a992c-it ; https://www.orizzontescuola.it/litalia-ha-un-problema-gli-adulti-con-poche-competenze-lallarme-di-gavosto-e-romano/ ; https://ec.europa.eu/eurostat/statistics-explained/index.php/Government_expenditure_on_education ; https://www.cso.ie/en/releasesandpublications/ep/p-piaac/programmefortheinternationalassessmentofadultcompetenciespiaac2023/internationalcomparison ; https://leo.blogs.uni-hamburg.de/wp-content/uploads/2025/09/LEO-PIAAC-2023-Brochure_CountryStoryTable_France-v3.pdf
 
 **8. Tutela del patrimonio: FUORI DALLA TESI (Fede, 10 dic).** Restauro e conservazione sono sacrosanti e non toccano direttamente la tesi iniziale.
+
+## Il Risorgimento come epoca più onesta (Fede, 10 dic)
+
+**Tesi di Fede.** Paradossalmente il Risorgimento è l'epoca più onesta: colleziona i miti e li mette in fila sapendo di trattare popoli diversi messi insieme. L'origine nobile (Roma antica, Rinascimento) è raccontata dopo.
+**Verificato a sostegno.** Gioberti, *Del primato morale e civile degli italiani* (1843): il popolo italiano «è un desiderio e non un fatto, un presupposto e non una realtà, un nome e non una cosa». Mameli 1847: «non siam popolo, perché siam divisi».
+Fonte: https://it.wikiquote.org/wiki/Vincenzo_Gioberti
+**Cautela.** Lo stesso libro di Gioberti proclama il «primato» degli italiani sul mondo (Settembrini lo ricorda come un libro che diceva agli italiani di essere il primo popolo del mondo); Mazzini parla della «Terza Roma». Il Risorgimento è onesto sulla mancanza del popolo, non sull'origine: il primato antico lo inventa già lui. Il passaggio da «desiderio» a «fatto dato per scontato» avviene dopo (fascismo per Roma, dopoguerra e marchio per il Rinascimento). Da verificare con fonte: Mazzini e la Terza Roma.
+Fonti: https://museotorino.it/resources/pdf/books/534/files/assets/common/downloads/page0416.pdf ; https://britannica.com/topic/Del-primato-morale-e-civile-degli-italiani
+
+## Gli italiani sono migranti (Fede, 10 dic)
+
+**Tesi di Fede.** Il passaggio successivo è la natura intrinseca degli italiani: gli italiani sono migranti.
+**Dati verificati.**
+- Emigrazione 1876–1915: circa 14 milioni di partenze, in un Regno che nel 1911 contava circa 35 milioni di abitanti (ISTAT, già nel cap. 2).
+- Migrazione interna 1955–1971: più di nove milioni di persone da una parte all'altra del Paese e dalla campagna alla città. Fonte: https://www.museotorino.it/resources/pdf/books/115/files/assets/common/downloads/page0267.pdf
+- Oggi: 6,63 milioni di cittadini italiani iscritti all'AIRE al 1° gennaio 2026 (Rapporto Italiani nel Mondo 2026, Fondazione Migrantes); erano poco più di 3,1 milioni nel 2006. Al 1° gennaio 2025: 6.412.752, quasi 12 su 100 dei cittadini italiani. Fonti: https://lavocedinewyork.com/news/2026/11/14/italiani-allestero-la-comunita-supera-quota-66-milioni/ ; https://www.avvenire.it/attualita/sono-emigrati-12-italiani-su-100-ecco-dove-vivono_100771
+- Arrivi storici: dodici minoranze linguistiche (legge 482/1999), vedi sopra.
+**Cautela di metodo.** «Natura intrinseca» rischia di diventare un nuovo mito essenzialista; più solido parlare dell'esperienza più condivisa, quella che attraversa tutte le epoche del libro (arrivi, partenze, spostamenti interni).
