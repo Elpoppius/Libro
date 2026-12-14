@@ -2,6 +2,12 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
+## Aggiornamento al 14 dicembre 2026
+Verifica generale prima della stampa (Fede: «Verifica tutto e presentami il pdf»):
+- **Impaginato**: 222 pagine più la copertina, indice e segnalibri corrispondenti alle pagine reali, nessuna pagina quasi vuota nuova. Corretto un difetto tipografico presente in tutto il libro: il trattino di a capo usciva in un carattere di ripiego (Crimson Text) perché EB Garamond non ha il segno U+2010; ora è il trattino normale del Garamond (`hyphenate-character` in book.css). Aggiunto il Garamond latin-ext per la «ș» di Timișoara. Resta in DejaVu solo il cuore di «I ♥ NY» (cap. 15), che il Garamond non ha.
+- **Lingua**: Italian Checker senza segnalazioni grammaticali su tutto il libro; nessun tratto oltre soglia, salvo due casi esattamente al limite in capitoli già validati (cap. 1, code «, e»; cap. 6, un «per la prima volta»), lasciati com'erano.
+- **Fatti**: cap. 13, siti UNESCO italiani «sessantadue dal luglio 2026» (teatri condominiali dell'Italia centrale; prima «sessantuno dal luglio 2025», in contrasto con il cap. 25). Cap. 24, regola UE sulle auto del 2035: «un taglio intorno al 90 per cento» e nota con la data giusta del voto in commissione Ambiente (4 novembre 2026, 87,5 per cento; aula a dicembre). Chiuse le fonti aperte: Bolognina confermata da Parisini, *Storia e futuro* 54, 2021 (nota del cap. 16); Libia 1939 con il dato del censimento, 108.419 (nota del cap. 2); GSPI 2026 confermato (Giappone terzo e primo per prodotti e marchi, Italia nona). Ricontrollati anche Berlino 2026 (Linke 25,7) e l'inchiesta sul cubo nero (nessun giudizio).
+
 ## Aggiornamento al 10 dicembre 2026
 - **Conclusioni (cap. 25) riscritte e approvate da Fede** dopo il dialogo del 10 dicembre (appunti, scaletta a imbuto e stesure in `lavoro/conclusioni/`). Il capitolo sviluppa un ragionamento invece di riassumere il libro: il punto zero come desiderio diventato origine; la migrazione lasciata fuori dal racconto e il passato senza fame; lo Stato custode (primato UNESCO al posto della leggenda del «50 per cento», riforma dei musei del 2014, la *Ragazza con l'orecchino di perla* a Bologna); il cinema come specchio (neorealismo, Fantozzi e i due tempi di Pirandello, festival 2016–2026 a confronto con la Francia, *Benvenuti al Sud* come caso isolato, *Cento domeniche*); la chiave di Fabbri come metodo e provocazione; aporofobia ed età; la domanda finale, con la parola «Belpaese» solo nell'ultima riga. Tolta la proposta della giornata delle migrazioni. Otto pagine (175–182), 24 note; libro a 224 pagine più la copertina. In Bibliografia aggiunti Gioberti, Dohmen e altri, Cortina e Pirandello.
 
@@ -91,5 +97,5 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 - **Copia di riferimento**: dal 3 dicembre il repository GitHub Elpoppius/Libro, condiviso dai due account (regole in LEGGIMI-COORDINAMENTO.md); contiene anche il lavoro della sera del 2 dicembre (ritmo capp. 2-21, correzioni cap. 2, fonti deboli 1-10, colophon, epigrafe Pertini al cap. 9). Prova di stampa: 201 pagine.
 - Lettura di Fede: saggio e capp. 1-5 validati; si riprende dal cap. 6.
 - Taglio di circa un quinto dei capp. 14-15: da decidere.
-- Fonti ancora da consultare: Libia 1939 (Annuario statistico 1941); Bolognina, «quasi la metà delle case della periferia» 1906-1939 (Betti e De Maria; togliere *Metronomie* 2007 se il dato è nel volume); GSPI 2026 da ricontrollare prima della stampa.
+- Fonti ancora da consultare: chiuse il 14 dicembre 2026 (vedi l'aggiornamento in cima).
 - Per l'autopubblicazione: ISBN e tipografia nel colophon; indice dei nomi; 3 mm di abbondanza e copertina stesa.

@@ -4,6 +4,8 @@
 
 /* ---------- Caratteri ---------- */
 @font-face { font-family: "Garamond"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Garamond"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-024F, U+0259, U+1E00-1EFF; }
+@font-face { font-family: "Garamond"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-ext-400-italic.woff2) format("woff2"); unicode-range: U+0100-024F, U+0259, U+1E00-1EFF; }
 @font-face { font-family: "Garamond"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-italic.woff2) format("woff2"); }
 @font-face { font-family: "Garamond"; font-weight: 500; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-500-normal.woff2) format("woff2"); }
 @font-face { font-family: "Garamond"; font-weight: 600; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-600-normal.woff2) format("woff2"); }
@@ -56,7 +58,7 @@
 @page capopen { @top-left { content: none; } @top-center { content: none; } @top-right { content: none; }
   @bottom-right { content: counter(page); font: 500 7.5pt var(--sans); color: var(--ink); } }
 
-html { color: var(--ink); }
+html { color: var(--ink); hyphenate-character: "-"; }
 body { margin: 0; font-family: var(--serif); font-size: 11.4pt; line-height: 15.2pt; font-variant-numeric: proportional-nums; }
 h1, h2, h3, h4, .sn, .numeri, table, figcaption { hyphens: none; }
 
