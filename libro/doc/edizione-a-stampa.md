@@ -2,6 +2,45 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
+## Aggiornamento al 18 dicembre 2026: capitolo 2 riscritto e chiuso
+Fede ha rivisto il cap. 2 nel doc *Capitolo 2 · L'età giolittiana e l'Italia sullo scacchiere* (Claude Docs), anche con commenti @Claude sul testo, e lo ha chiuso il 18 dicembre. Sostituito in `libro/cap2.html`; la versione precedente resta in `libro/cap2_old.html` (fuori dal build). Epigrafe di Pascoli e data «1900» mantenute. Testo del doc in `lavoro/riscrittura/`.
+- Struttura: attacco «Roma, 4 giugno 1911, piazza Venezia» (Vittoriano, Mostra etnografica, legge Daneo-Credaro); ritratto di Giolitti (Palazzo Braschi 1892 da Emma Perodi, Palamidone e Sirena, il sarto e il gobbo come frase attribuita, morte a Cavour); neutralità negli scioperi 1901, sciopero generale 1904, Salvemini e il «ministro della mala vita», suffragio 1912; ritorno al compleanno ed emigrazione; Libia sotto Giolitti; Galbani. La grande proletaria: Pascoli a Barga; la Fiat come risposta («la grande proletaria… invece di andare a Tripoli va a nord»: Palazzo Bricherasio 1899, Agnelli, 3½ HP, Detroit, Zero 1912, filiera); Marinetti e Parigi. La pastasciutta e il contadino di Adria nel 1911 (archetipo, non personaggio reale: «i suoi nipoti»). Il corpo. *Cabiria* ed Ellis Island con Guazzoni e l'Astor Theatre di Broadway. Chiusa con fabbriche, America e scuola.
+- 24 note (prima 9). Da confermare su fonte a stampa: p. 469 di Perodi; il passo del sarto e del gobbo nelle *Memorie*; i nove mesi di *Quo vadis?* all'Astor Theatre (1913). Fede ha scelto di non aggiungere «dai sei anni in su» al dato sugli analfabeti, e di togliere «del capitolo precedente» dopo «le due Italie».
+- Fede su «Niente di strano»: formula usata troppo, da dosare.
+- Impaginato: cap. 2 pp. 31–37; libro a 228 pagine più la copertina. Italian Checker: nessun errore.
+
+## Aggiornamento al 17 dicembre 2026: capitolo 1 riscritto e chiuso
+Fede ha riscritto il cap. 1 nella sua voce, con Claude, sezione per sezione (doc di lavoro *Torino, 18 febbraio 1861* in Claude Docs), e lo ha dichiarato «perfetto» il 17 dicembre. Sostituito in `libro/cap1.html`; la versione precedente resta in `libro/cap1_old.html` (fuori dal build). Testo del doc in `lavoro/riscrittura/`.
+- Struttura: attacco «Torino, 18 febbraio 1861, Palazzo Carignano» (popoli stranieri tra loro allo stesso tavolo, Gaeta, Bologna e la rocca di Galliera, Cavour francofono, Nizza e Savoia, «si era stranieri anche tra italofoni»); Fare gli italiani (d'Azeglio e l'«effetto Mandela»); Statue e sussidiari (Parma 28 maggio 1893 e Strada San Barnaba → Strada Garibaldi 1882, Vittoriano «macchina da scrivere», Festa dello Statuto, *Cuore*, Artusi in scena, il contadino di Adria come esempio romanzato, vino e fillossera «vite italo-americana», Bel Paese); Il cranio di Villella (Pavia 1870, Franchetti e Sonnino 1876, sentenze 2012–2019); Il Grand Tour e i *dago* (New Orleans 1891, Aigues-Mortes 1893 con forbice 8–17 morti, Goethe e Byron/Filicaia, Garibaldi a Londra e Marx); Un Paese sulla carta (ritorno a Palazzo Carignano, chiusa verso il 1911).
+- 28 note (prima 10). Fonti verificate il 17 dicembre: Gaeta 13 febbraio 1861; elettori 1861 418.696 (1,92 ogni cento abitanti); Castellani, *Studi linguistici italiani* VIII (1982), pp. 3–26; Bel Paese Galbani 1906; Byron canto IV stanza 42; *wop* attestato dal 1906 (non usato nel 1891).
+- Ancora aperte: fonte per «una delle più grandi migrazioni dell'età moderna»; carta d'archivio sui reati di Villella.
+- Tolti rispetto alla versione precedente: brigantaggio e legge Pica, prime colonie (Assab, Massaua, Dogali, Adua), prefetture e sventramenti.
+- Impaginato: cap. 1 pp. 23–30 (prima 23–28). Italian Checker: nessun errore; unico tratto oltre soglia le code «, e» (7,4‰).
+
+## Coordinate di registro (Fede, 17 dicembre 2026)
+Approvate da Fede sulla seconda stesura del cap. 2 («questo registro è molto più mio»). La prima stesura era troppo levigata e letteraria: questa è la taratura da usare per tutte le riscritture. Sono i modelli indicati da Fede fin dall'inizio (Barbero, Grandi, Alberto e Piero Angela).
+- **Tono parlato, da narratore che racconta a voce**, non da saggio letterario. Formule sue da usare con naturalezza (senza abusarne): «Siamo al…», «Ci troviamo…», «Prendiamo…», «Si tratta di…», «Torniamo al nostro…», «Niente di strano, d'altronde…» (con parsimonia, Fede 18 dicembre), «Quindi…», «Come abbiamo visto…», «a detta di tutti».
+- **Scene ricostruite con un dettaglio fisico** (i baffi di Artusi, la lampada a olio, Pascoli «con la barba, che morirà pochi mesi dopo»), sempre su fatti verificati; quello che è romanzato si presenta come tale («Prendiamo un contadino di Adria»).
+- **Personaggi con un ritratto** (Cavour, d'Azeglio, Artusi, Giolitti, Agnelli, Guazzoni): data e luogo, «Si tratta di…», un dettaglio rivelatore, il mito confrontato con il fatto.
+- **Ironia secca e sarcasmo leggero, anche con paragoni anacronistici o moderni**: «Non è la Società delle Nazioni, tantomeno l'ONU», «l'effetto Mandela», «l'import-export è sempre stato un vanto italiano», «il *Gladiatore* del cinema muto», «un'usanza che in Italia avrà lunga vita», «Come previsione, quella di Pascoli non è delle migliori», «neutrale fino a un certo punto», «un prodotto da salumeria».
+- **Giudizio detto chiaro, in una frase piana**: «Mentre a Roma si festeggia il compleanno, una parte degli invitati ha già fatto le valigie».
+- **Il «noi» e i personaggi ricorrenti**: «esportavamo braccia»; il contadino di Adria torna da un capitolo all'altro come archetipo per raccontare i dati, non come personaggio reale.
+- **Collegamenti espliciti con i capitoli precedenti e tra le sezioni**, anche ironici; i passaggi tra un tema e l'altro devono essere organici (Fede: niente salti nel mezzo del paragrafo).
+- **Da evitare**: periodi troppo bilanciati e immagini letterarie di Claude, sintesi astratte, ripetizioni ravvicinate (Torino, Parigi, «in serie»); restano valide le norme già fissate (niente triadi, niente «non X, ma Y», niente «insomma», niente due punti rivelatori, numeri in lettere fino a cento e per le cifre tonde, nomi degli studiosi in nota).
+
+## Aggiornamento al 17 dicembre 2026: la voce dell'autore
+Fede ha riscritto di suo pugno l'attacco del cap. 1 e ha chiesto di fissarne lo stile come norma. Queste norme valgono per le riscritture e prevalgono sulle norme di stile precedenti dove le contraddicono.
+- **Attacco come inquadratura.** Luogo, data, edificio, poi «ci troviamo». La tesi si mostra in una scena prima di essere detta.
+- **Contesto evocato, non cronologia.** Dinastie, persone e luoghi danno spessore alla scena; niente elenchi di fatti e di date. Le date entrano solo quando sono la notizia.
+- **Narratore presente e ironico**, anche con paragoni anacronistici. La figura «non è X, tantomeno Y» è ammessa quando è una battuta del narratore, non quando è una correzione camuffata.
+- **Dati secchi dentro la frase**, come conseguenza della scena. Chi ha fatto la stima va in nota, non nel testo. Se le stime non coincidono si dà la forbice («tra il 2,5 e il 10 per cento»).
+- **Periodi lunghi** che accumulano; le frasi brevi della bozza non sono una scelta di stile.
+- **Tempi verbali come prospettiva:** presente per la scena, passato per ciò che c'era prima, futuro per ciò che verrà.
+- **Collegamenti tra fatti lontani** («d'altronde»).
+- **Movimento dall'alto al basso:** l'aula, i protagonisti, il Paese reale, il campanile, chi parte.
+- **Regola per Claude nelle revisioni:** si corregge il dato, non il modo di dirlo. Niente levigature e niente frasi esplicative aggiunte; ogni frase toccata deve chiarire di chi o di che cosa si parla e restare nella voce di Fede.
+- **Metodo di lavoro (dal 17 dicembre):** ogni capitolo si riscrive in un Claude Doc; Fede commenta sul testo (anche con @Claude) e Claude risponde con suggerimenti; a capitolo chiuso il testo passa in `libro/capN.html` e la versione precedente resta in `libro/capN_old.html`.
+
 ## Aggiornamento al 14 dicembre 2026
 Verifica generale prima della stampa (Fede: «Verifica tutto e presentami il pdf»):
 - **Impaginato**: 222 pagine più la copertina, indice e segnalibri corrispondenti alle pagine reali, nessuna pagina quasi vuota nuova. Corretto un difetto tipografico presente in tutto il libro: il trattino di a capo usciva in un carattere di ripiego (Crimson Text) perché EB Garamond non ha il segno U+2010; ora è il trattino normale del Garamond (`hyphenate-character` in book.css). Aggiunto il Garamond latin-ext per la «ș» di Timișoara. Resta in DejaVu solo il cuore di «I ♥ NY» (cap. 15), che il Garamond non ha.
@@ -73,7 +112,8 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 
 ## Stile della prosa
 - Modelli: Alberto Angela, Alessandro Barbero, Piero Angela, Alberto Grandi. Prosa divulgativa con il "noi" del narratore.
-- Niente elenchi di tre; niente chiuse a effetto; niente "non X, ma Y"; niente due punti che annunciano la rivelazione.
+- Niente elenchi di tre; niente chiuse a effetto; niente "non X, ma Y" (salvo la battuta del narratore «non è X, tantomeno Y», dal 17 dicembre); niente due punti che annunciano la rivelazione.
+- Voce dell'autore e coordinate di registro (dal 17 dicembre): vedi gli aggiornamenti in cima.
 - Sintesi finale: il concetto che emerge dal capitolo, mai un elenco delle cose affrontate; se l'ultima sottosezione fa già l'analisi, niente somme; chiuse di fine parte come sintesi della parte (Fede, 3 dicembre).
 - Epigrafi solo su Italia e italiani, verificate.
 - Periferia interna e cintura sempre distinte.
@@ -86,7 +126,7 @@ Solo tipografica (decisione del 1° dicembre): fondo crema, titolo in Bodoni, fi
 ## Norme redazionali
 - « » per citazioni; “ ” per l'uso distanziato; "per cento" in lettere.
 - Numeri in lettere fino a cento e per le cifre tonde (mille, trecentomila, cinque milioni); in cifre gli altri (530.000); un solo sistema per frase; stessa norma nei titoletti; anniversari e durate in lettere (Fede, 3 dicembre).
-- Le stime portano il nome di chi le ha fatte.
+- Le stime portano il nome di chi le ha fatte, in nota (dal 17 dicembre il nome non sta più nel testo); con stime discordanti si dà la forbice.
 - Inchieste in corso: nessuno giudicato. Esiti non definitivi (es. trattative di governo): fuori dal testo.
 - Questioni discusse: posizioni con chi le sostiene, senza verdetto.
 
