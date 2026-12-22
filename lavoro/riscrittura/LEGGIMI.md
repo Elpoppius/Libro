@@ -6,10 +6,7 @@ Metodo: ogni capitolo si riscrive in un Claude Doc nel registro fissato in `libr
 |---|---|---|
 | 1 · Lo Stato liberale e il mito fondativo | chiuso il 17 dicembre | `cap1-doc-Torino-18-febbraio-1861.md` (testo del doc), `libro/cap1.html` |
 | 2 · L'età giolittiana e l'Italia sullo scacchiere | chiuso il 18 dicembre | `cap2-doc.md` (testo del doc; i suggerimenti accettati a voce sono già in `libro/cap2.html`, che fa fede) |
-| 3 · La Prima guerra mondiale | prima stesura nel registro, da leggere | `cap3-da-importare-in-Claude-Docs.docx` e `.md` |
+| 3 · La Prima guerra mondiale | chiuso il 21 dicembre | `cap3-doc.md` (testo del doc), `libro/cap3.html` |
+| 4 · Vittoria mutilata e fascismo | rivisto e chiuso il 22 dicembre | `cap4-doc.md` (testo del doc), `libro/cap4.html` |
 
-## Come riprendere il cap. 3 da un altro account
-1. In una conversazione con il repository collegato, chiedere a Claude di aprire `lavoro/riscrittura/cap3-da-importare-in-Claude-Docs.docx` in Claude Docs, parola per parola (oppure importarlo a mano dal menu dei Claude Docs).
-2. La riga con data e nome sotto il titolo è un segnaposto: si può togliere.
-3. Le note sono in apice nel testo (¹–⁸) e in elenco in fondo, come nei doc dei capp. 1 e 2.
-4. Da verificare prima di chiudere: Cadorna figlio del generale di Porta Pia (non ancora controllato su fonte), note 1 e 3 da completare su fonte a stampa, edizione di *Chi l'ha detto?* per la frase di Orlando (nota 8).
+I file `cap3-da-importare-in-Claude-Docs` sono la prima stesura del cap. 3, superata da `cap3-doc.md`.
