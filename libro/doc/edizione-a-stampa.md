@@ -2,6 +2,16 @@
 
 *Avviata il 30 novembre 2026. Il libro "smart" (artefatto web) resta; questa è la sua versione da pubblicazione. Destinazione: copia personale stampata subito, autopubblicazione più avanti. Metodo: prima una prova, approvata da Fede il 1° dicembre 2026 ("lo stile ci siamo"); poi tutto il libro.*
 
+## Aggiornamento al 23 dicembre 2026: capitoli 3, 4 e 5 in stile, chiusi; capitolo 6 in lettura
+Claude ha riscritto i tre capitoli nella voce fissata il 17 dicembre, nel doc unico *Capitoli 3, 4 e 5 · stesura in stile* (Claude Docs). Fede li ha corretti e chiusi il 23 dicembre («i capitoli sono ok puoi chiuderli e confezionarmi»). Testo in `libro/cap3.html`, `cap4.html` e `cap5.html`; versione precedente del 5 in `cap5_old.html`.
+- Aggiunte di Fede: Pola e Zara e gli italiani «fatti» e «disfatti»; Fiume tra l'eroico e il tragicomico; il racconto della Russia che si unisce a quello partigiano; la «brava gente» che cresce anche dalla vergogna. Mantenute le sue correzioni precedenti ai capp. 3 e 4.
+- Filo romanzato: il nipote del contadino di Adria, il ragazzo del '99, va a Littoria nel 1932; suo figlio parte per il Don; nel 1944 il fronte di Anzio arriva al podere.
+- Cap. 5, dati corretti: la mortalità dei bambini ha un picco anche nella Grande guerra; tolto il «primo grande sciopero di massa nell'Europa dominata dall'Asse» (Amsterdam, febbraio 1941); bombe su Torino e Genova dall'11-12 giugno 1940; pane 200 grammi, 150 dal marzo 1942; «quasi nessuno» processato (generale Bellomo, 1945).
+- Fonti non consultate direttamente: Terhoeven 2006, Lo Biundo 2017, *Anzio Beachhead*. Da sostituire con una fonte a stampa: Guido Keller (Wikipedia).
+- Impaginato: 234 pagine più la copertina (prima 228). Il richiamo di nota resta attaccato alla parola che lo precede (`build_wp.py`).
+- Cap. 6: stesura in stile nel doc *Capitolo 6 · Resistenza, Salò, guerra civile*, in attesa di Fede. Carbonara nominata a Roma già il 23 agosto 1939 (*De Koerier*, ritrovato nel 2026): da correggere anche il cap. 13, «documentato dal 1950».
+- Nei doc di revisione Claude segna ogni correzione con un commento (richiesta di Fede).
+
 ## Aggiornamento al 22 dicembre 2026: capitolo 4 rivisto e chiuso
 Fede ha rivisto il cap. 4 nel doc *Capitolo 4 · Vittoria mutilata e fascismo* (Claude Docs) e lo ha chiuso il 22 dicembre («capitolo 4 ok»). A differenza dei capp. 1-3 non è una riscrittura: è il testo precedente con le aggiunte di Fede, raccordate da Claude. Struttura, epigrafe di Marinetti e data «1919» mantenute. Versione precedente in `libro/cap4_old.html` (fuori dal build).
 - Aggiunte di Fede: la minaccia socialista che dopo la rivoluzione russa «spaventa tutto l'Occidente» (respinto «alibi»: la paura era reale); «Littoria, oggi Latina»; la tradizione «come una famiglia di nobile discendenza, ma senza ricchezze né palazzi»; la colomba «colmo del riuso»; la retorica del contadino genuino; il nuovo paragrafo finale sui bambini nati sotto il fascismo e sul capitalismo che assorbe le tradizioni.

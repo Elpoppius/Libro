@@ -50,6 +50,8 @@ def endnotes(chap):
     def sub(m):
         notes.append(m.group(1)); return f'<sup class="nr">{len(notes)}</sup>'
     chap = re.sub(r'<span class="fn">(.*?)</span>', sub, chap)
+    # il richiamo resta attaccato alla parola che lo precede, mai a inizio riga
+    chap = re.sub(r'([^\s<>]{1,2})(<sup class="nr">\d+</sup>)', r'<span style="white-space: nowrap">\1\2</span>', chap)
     if notes:
         num = re.sub(r"<[^>]+>", "", re.search(r'<p class="cap-num">(.*?)</p>', chap).group(1)).strip()
         tit = re.sub(r"\s+", " ", re.sub(r"<br>", " ", re.search(r'<h2 class="cap-titolo[^"]*">(.*?)</h2>', chap, re.S).group(1))).strip()
