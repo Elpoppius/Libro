@@ -10,7 +10,8 @@ Claude ha riscritto i tre capitoli nella voce fissata il 17 dicembre, nel doc un
 - Fonti non consultate direttamente: Terhoeven 2006, Lo Biundo 2017, *Anzio Beachhead*. Da sostituire con una fonte a stampa: Guido Keller (Wikipedia).
 - Impaginato: 234 pagine più la copertina (prima 228). Il richiamo di nota resta attaccato alla parola che lo precede (`build_wp.py`).
 - **Cap. 6 chiuso il 23 dicembre** (Fede: «Perfetto, chiudi e confeziona»): `libro/cap6.html`, precedente in `cap6_old.html`. La Parte prima (capp. 1-6) è tutta in stile. Aggiunte di Fede: linea Gotica e regioni rosse (non «il fronte più lungo», primato non dimostrabile), il partigiano come “terrorista” per chi sta dall'altra parte, la rivoluzione sovietica che ispira le brigate comuniste, il 25 aprile come festa di strada. Carbonara: nome documentato dal 1939 anche nel cap. 13. Fonte da consultare: tesi Lunardi (Padova).
-- Cap. 15, p. 123: paragrafo provvisorio sulle tre feste del 25 aprile a Bologna, da rivedere nel doc.
+- **Cap. 7 chiuso il 23 dicembre** (Fede: «capitolo approvato»): `libro/cap7.html`, precedente in `cap7_old.html`. Filo romanzato: con l'alluvione del 1951 i parenti di Adria raggiungono Latina. La frase «i panni sporchi» non risulta di Andreotti: da allineare il cap. 14. Da riscontrare su fonte ISTAT i «quattro italiani su dieci» in agricoltura. Impaginato: 238 pagine più la copertina, cap. 8 p. 72.
+- Cap. 15, p. 125: paragrafo provvisorio sulle tre feste del 25 aprile a Bologna, da rivedere nel doc.
 - Impaginato: 236 pagine più la copertina; Parte seconda p. 63, cap. 7 p. 65.
 - Nei doc di revisione Claude segna ogni correzione con un commento (richiesta di Fede). Per questo il PDF con le modifiche evidenziate non si consegna più, per nessun capitolo (Fede, 23 dicembre): alle sincronizzazioni vanno il PDF pulito, l'elenco delle modifiche e le pagine che slittano.
 
