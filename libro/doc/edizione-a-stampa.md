@@ -10,7 +10,7 @@ Claude ha riscritto i tre capitoli nella voce fissata il 17 dicembre, nel doc un
 - Fonti non consultate direttamente: Terhoeven 2006, Lo Biundo 2017, *Anzio Beachhead*. Da sostituire con una fonte a stampa: Guido Keller (Wikipedia).
 - Impaginato: 234 pagine più la copertina (prima 228). Il richiamo di nota resta attaccato alla parola che lo precede (`build_wp.py`).
 - Cap. 6: stesura in stile nel doc *Capitolo 6 · Resistenza, Salò, guerra civile*, in attesa di Fede. Carbonara nominata a Roma già il 23 agosto 1939 (*De Koerier*, ritrovato nel 2026): da correggere anche il cap. 13, «documentato dal 1950».
-- Nei doc di revisione Claude segna ogni correzione con un commento (richiesta di Fede).
+- Nei doc di revisione Claude segna ogni correzione con un commento (richiesta di Fede). Per questo il PDF con le modifiche evidenziate non si consegna più, per nessun capitolo (Fede, 23 dicembre): alle sincronizzazioni vanno il PDF pulito, l'elenco delle modifiche e le pagine che slittano.
 
 ## Aggiornamento al 22 dicembre 2026: capitolo 4 rivisto e chiuso
 Fede ha rivisto il cap. 4 nel doc *Capitolo 4 · Vittoria mutilata e fascismo* (Claude Docs) e lo ha chiuso il 22 dicembre («capitolo 4 ok»). A differenza dei capp. 1-3 non è una riscrittura: è il testo precedente con le aggiunte di Fede, raccordate da Claude. Struttura, epigrafe di Marinetti e data «1919» mantenute. Versione precedente in `libro/cap4_old.html` (fuori dal build).

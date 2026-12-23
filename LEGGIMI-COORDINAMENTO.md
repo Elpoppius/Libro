@@ -8,11 +8,11 @@ Dal 3 dicembre 2026 la copia unica dei sorgenti è il repository GitHub **Elpopp
 - fa subito commit e `git push`, con un messaggio che dica capitolo e richiesta di Fede. Se il push è rifiutato, `git pull --rebase` e di nuovo push.
 
 Quando Fede chiede di **sincronizzare tutto su GitHub**, dopo il push si consegnano sempre in chat:
-- il PDF del libro con le modifiche evidenziate (frasi nuove o riscritte in giallo, a margine com'era prima e il testo tolto);
+- il PDF del libro pulito, senza evidenziazioni (Fede, 23 dicembre: le correzioni si vedono già come commenti nei doc di lavoro);
 - l'elenco delle modifiche fatte dall'ultima sincronizzazione, una per riga: capitolo, numero di pagina stampato in cui si trova ora, breve descrizione;
 - le pagine che slittano senza cambiare testo (da quale pagina e di quanto).
 
-Lo strumento è `tools/evidenzia.py` (uso nell'intestazione del file): confronta il commit dell'ultima sincronizzazione con quello attuale e produce il PDF evidenziato e l'elenco grezzo delle modifiche con le pagine. Ogni sincronizzazione si registra in `lavoro/sincronizzazioni/AAAA-MM-GG.md` (commit di partenza, elenco, slittamenti): la successiva parte dal commit di quel file.
+Lo strumento è `tools/evidenzia.py` (uso nell'intestazione del file): confronta il commit dell'ultima sincronizzazione con quello attuale e produce l'elenco grezzo delle modifiche con le pagine; il PDF evidenziato che genera non si consegna più. Ogni sincronizzazione si registra in `lavoro/sincronizzazioni/AAAA-MM-GG.md` (commit di partenza, elenco, slittamenti): la successiva parte dal commit di quel file.
 
 Le prove di stampa non stanno nel repository: si rigenerano (vedi `libro/LEGGIMI-PASSAGGIO.md`, punto 7) e si mandano a Fede in chat.
 
