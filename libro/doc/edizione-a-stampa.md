@@ -9,7 +9,9 @@ Claude ha riscritto i tre capitoli nella voce fissata il 17 dicembre, nel doc un
 - Cap. 5, dati corretti: la mortalità dei bambini ha un picco anche nella Grande guerra; tolto il «primo grande sciopero di massa nell'Europa dominata dall'Asse» (Amsterdam, febbraio 1941); bombe su Torino e Genova dall'11-12 giugno 1940; pane 200 grammi, 150 dal marzo 1942; «quasi nessuno» processato (generale Bellomo, 1945).
 - Fonti non consultate direttamente: Terhoeven 2006, Lo Biundo 2017, *Anzio Beachhead*. Da sostituire con una fonte a stampa: Guido Keller (Wikipedia).
 - Impaginato: 234 pagine più la copertina (prima 228). Il richiamo di nota resta attaccato alla parola che lo precede (`build_wp.py`).
-- Cap. 6: stesura in stile nel doc *Capitolo 6 · Resistenza, Salò, guerra civile*, in attesa di Fede. Carbonara nominata a Roma già il 23 agosto 1939 (*De Koerier*, ritrovato nel 2026): da correggere anche il cap. 13, «documentato dal 1950».
+- **Cap. 6 chiuso il 23 dicembre** (Fede: «Perfetto, chiudi e confeziona»): `libro/cap6.html`, precedente in `cap6_old.html`. La Parte prima (capp. 1-6) è tutta in stile. Aggiunte di Fede: linea Gotica e regioni rosse (non «il fronte più lungo», primato non dimostrabile), il partigiano come “terrorista” per chi sta dall'altra parte, la rivoluzione sovietica che ispira le brigate comuniste, il 25 aprile come festa di strada. Carbonara: nome documentato dal 1939 anche nel cap. 13. Fonte da consultare: tesi Lunardi (Padova).
+- Cap. 15, p. 123: paragrafo provvisorio sulle tre feste del 25 aprile a Bologna, da rivedere nel doc.
+- Impaginato: 236 pagine più la copertina; Parte seconda p. 63, cap. 7 p. 65.
 - Nei doc di revisione Claude segna ogni correzione con un commento (richiesta di Fede). Per questo il PDF con le modifiche evidenziate non si consegna più, per nessun capitolo (Fede, 23 dicembre): alle sincronizzazioni vanno il PDF pulito, l'elenco delle modifiche e le pagine che slittano.
 
 ## Aggiornamento al 22 dicembre 2026: capitolo 4 rivisto e chiuso

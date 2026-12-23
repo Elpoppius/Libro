@@ -8,6 +8,6 @@ Metodo: ogni capitolo si riscrive in un Claude Doc nel registro fissato in `libr
 | 2 · L'età giolittiana e l'Italia sullo scacchiere | chiuso il 18 dicembre | `cap2-doc.md` (testo del doc; i suggerimenti accettati a voce sono già in `libro/cap2.html`, che fa fede) |
 | 3 · La Prima guerra mondiale | chiuso il 21 dicembre | `cap3-doc.md` (testo del doc), `libro/cap3.html` |
 | 3, 4 e 5 · in stile, doc unico | chiusi il 23 dicembre | `cap3-4-5-doc.md`, `libro/cap3.html`, `cap4.html`, `cap5.html` (fanno fede); superano `cap3-doc.md` e `cap4-doc.md` |
-| 6 · Resistenza, Salò, guerra civile | stesura in stile dal 23 dicembre, in lettura | doc *Capitolo 6 · Resistenza, Salò, guerra civile* |
+| 6 · Resistenza, Salò, guerra civile | chiuso il 23 dicembre | `cap6-doc.md` (testo del doc), `libro/cap6.html`; versione precedente in `libro/cap6_old.html` |
 
 I file `cap3-da-importare-in-Claude-Docs` sono la prima stesura del cap. 3, superata da `cap3-doc.md`.
