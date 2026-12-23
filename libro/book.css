@@ -4,9 +4,9 @@
 
 /* ---------- Caratteri ---------- */
 @font-face { font-family: "Garamond"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-normal.woff2) format("woff2"); }
-@font-face { font-family: "Garamond"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-024F, U+0259, U+1E00-1EFF; }
-@font-face { font-family: "Garamond"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-ext-400-italic.woff2) format("woff2"); unicode-range: U+0100-024F, U+0259, U+1E00-1EFF; }
+@font-face { font-family: "Garamond Ext"; font-weight: 400; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-ext-400-normal.woff2) format("woff2"); unicode-range: U+0100-024F, U+0259, U+1E00-1EFF; }
 @font-face { font-family: "Garamond"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Garamond Ext"; font-weight: 400; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-ext-400-italic.woff2) format("woff2"); unicode-range: U+0100-024F, U+0259, U+1E00-1EFF; }
 @font-face { font-family: "Garamond"; font-weight: 500; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-500-normal.woff2) format("woff2"); }
 @font-face { font-family: "Garamond"; font-weight: 600; font-style: normal; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-600-normal.woff2) format("woff2"); }
 @font-face { font-family: "Garamond"; font-weight: 600; font-style: italic; src: url(node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-600-italic.woff2) format("woff2"); }
@@ -31,7 +31,7 @@
   --trad: #7B2D5B; --mito: #2E3A87; --cibo: #5E6B1F; --scuola: #1F5F6B; --feste: #C4621A;
   /* esiti */
   --no: #A8261E; --mid: #9A6A0E; --ok: #2F6B3A; --tbd: #62666E;
-  --serif: "Garamond", serif;
+  --serif: "Garamond", "Garamond Ext", serif;
   --display: "Bodoni", serif;
   --sans: "Plex", "DejaVu Sans", sans-serif;
   --cond: "Plex Cond", "Plex", sans-serif;
