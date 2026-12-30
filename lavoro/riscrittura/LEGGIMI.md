@@ -14,6 +14,6 @@ Metodo: ogni capitolo si riscrive in un Claude Doc nel registro fissato in `libr
 | 9 · I diritti e gli anni di piombo | chiuso il 30 dicembre | `cap9-doc.md` (testo del doc), `libro/cap9.html`; versione precedente in `libro/cap9_old.html` |
 | 10 · L'Italia che ce la fa | chiuso il 30 dicembre | `cap10-doc.md` (testo del doc), `libro/cap10.html`; versione precedente in `libro/cap10_old.html` |
 | 11 · L'Italia da rifare | chiuso il 30 dicembre | `cap11-doc.md` (testo del doc), `libro/cap11.html`; versione precedente in `libro/cap11_old.html` |
-| 12 · Il Belpaese delle eccellenze | prossimo capitolo da scrivere in stile | |
+| 12 · Il Belpaese delle eccellenze | stesura in stile dal 30 dicembre, in lettura | doc *Capitolo 12 · Il Belpaese delle eccellenze* (https://claude.ai/artifact/LBXb38bo8TTUdfswRxrJqN) |
 
 I file `cap3-da-importare-in-Claude-Docs` sono la prima stesura del cap. 3, superata da `cap3-doc.md`.
