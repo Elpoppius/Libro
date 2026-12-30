@@ -72,7 +72,7 @@ Qui il libro trova la sua tesi. Le tradizioni che sentiamo come comuni, dalla pa
 
 Il racconto, in compenso, si dimentica dei due motori veri, il treno per Torino e la scuola media. Hanno fatto gli italiani più di qualunque monumento, e nessuno gli ha dedicato una sagra.
 
-Ad agosto il ragazzo della 500 torna a Latina a trovare i suoi. Arriva con la sua, con le valigie sul tetto, dopo un giorno intero di viaggio, e parcheggia nell'aia in modo che la vedano tutti. Il ragazzo del '99 chiede quanto beve. Intorno alla macchina gira il più piccolo di casa, che intanto è il primo della famiglia ad andare alle superiori. Ha letto più libri di tutti gli altri messi insieme, ha i capelli un po' lunghi e a tavola comincia a fare domande. Siamo quasi al Sessantotto.
+Ad agosto il ragazzo della 500 torna a Latina a trovare i suoi. Arriva con la sua, con le valigie sul tetto, dopo un giorno intero di viaggio, e parcheggia nell'aia in modo che la vedano tutti. Il ragazzo del '99 ci gira intorno e chiede quanto beve. Dietro di lui gira anche il più piccolo di casa, che è il primo della famiglia ad andare alle superiori e ormai è quasi al diploma. Ha letto più libri di tutti gli altri messi insieme, ha i capelli un po' lunghi e a tavola comincia a fare domande. Siamo quasi al Sessantotto.
 
 [^1]: «La Fiat 500 compie 60 anni», *Panorama*, 2017, per il corteo del 2 luglio 1957 e il prezzo (presentazione ufficiale il 4 luglio); *Autoblog*, 14 giugno 2020, per l'accoglienza e il ribasso.
 [^2]: ISTAT, conti nazionali storici.
