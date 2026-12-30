@@ -10,6 +10,7 @@ Metodo: ogni capitolo si riscrive in un Claude Doc nel registro fissato in `libr
 | 3, 4 e 5 · in stile, doc unico | chiusi il 23 dicembre | `cap3-4-5-doc.md`, `libro/cap3.html`, `cap4.html`, `cap5.html` (fanno fede); superano `cap3-doc.md` e `cap4-doc.md` |
 | 6 · Resistenza, Salò, guerra civile | chiuso il 23 dicembre | `cap6-doc.md` (testo del doc), `libro/cap6.html`; versione precedente in `libro/cap6_old.html` |
 | 7 · Ricostruzione e Repubblica | chiuso il 23 dicembre | `cap7-doc.md` (testo del doc), `libro/cap7.html`; versione precedente in `libro/cap7_old.html` |
-| 8 · Il miracolo | stesura in stile dal 30 dicembre, in lettura | doc *Capitolo 8 · Il miracolo* (https://claude.ai/artifact/CN8R9TbXfsXgTqTbaHhJZk) |
+| 8 · Il miracolo | chiuso il 30 dicembre | `cap8-doc.md` (testo del doc), `libro/cap8.html`; versione precedente in `libro/cap8_old.html` |
+| 9 · I diritti e gli anni di piombo | stesura in stile dal 30 dicembre, in lettura | doc *Capitolo 9 · I diritti e gli anni di piombo* |
 
 I file `cap3-da-importare-in-Claude-Docs` sono la prima stesura del cap. 3, superata da `cap3-doc.md`.
