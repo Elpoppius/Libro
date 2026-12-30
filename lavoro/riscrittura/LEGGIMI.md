@@ -11,6 +11,7 @@ Metodo: ogni capitolo si riscrive in un Claude Doc nel registro fissato in `libr
 | 6 · Resistenza, Salò, guerra civile | chiuso il 23 dicembre | `cap6-doc.md` (testo del doc), `libro/cap6.html`; versione precedente in `libro/cap6_old.html` |
 | 7 · Ricostruzione e Repubblica | chiuso il 23 dicembre | `cap7-doc.md` (testo del doc), `libro/cap7.html`; versione precedente in `libro/cap7_old.html` |
 | 8 · Il miracolo | chiuso il 30 dicembre | `cap8-doc.md` (testo del doc), `libro/cap8.html`; versione precedente in `libro/cap8_old.html` |
-| 9 · I diritti e gli anni di piombo | stesura in stile dal 30 dicembre, in lettura | doc *Capitolo 9 · I diritti e gli anni di piombo* (https://claude.ai/artifact/7Yb2WpF9XTYodvn1pUFbBo) |
+| 9 · I diritti e gli anni di piombo | chiuso il 30 dicembre | `cap9-doc.md` (testo del doc), `libro/cap9.html`; versione precedente in `libro/cap9_old.html` |
+| 10 · L'Italia che ce la fa | prossimo capitolo da scrivere in stile | |
 
 I file `cap3-da-importare-in-Claude-Docs` sono la prima stesura del cap. 3, superata da `cap3-doc.md`.
