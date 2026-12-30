@@ -13,6 +13,6 @@ Metodo: ogni capitolo si riscrive in un Claude Doc nel registro fissato in `libr
 | 8 · Il miracolo | chiuso il 30 dicembre | `cap8-doc.md` (testo del doc), `libro/cap8.html`; versione precedente in `libro/cap8_old.html` |
 | 9 · I diritti e gli anni di piombo | chiuso il 30 dicembre | `cap9-doc.md` (testo del doc), `libro/cap9.html`; versione precedente in `libro/cap9_old.html` |
 | 10 · L'Italia che ce la fa | chiuso il 30 dicembre | `cap10-doc.md` (testo del doc), `libro/cap10.html`; versione precedente in `libro/cap10_old.html` |
-| 11 · L'Italia da rifare | prossimo capitolo da scrivere in stile | |
+| 11 · L'Italia da rifare | stesura in stile dal 30 dicembre, in lettura | doc *Capitolo 11 · L'Italia da rifare* (https://claude.ai/artifact/5YiW3NghRM8hTzo3nTkJMw) |
 
 I file `cap3-da-importare-in-Claude-Docs` sono la prima stesura del cap. 3, superata da `cap3-doc.md`.
